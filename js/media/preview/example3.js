@@ -1,3 +1,4 @@
 window['mediapreview_example3_options'] = {
-    filteractive: false
+    filteractive: false,
+    timeNavigation: false
 };
