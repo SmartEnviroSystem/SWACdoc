@@ -13,6 +13,8 @@
 {"id": 12, "rfrom": "*", "rto": "concepts/libraries.html", "name": "Libraries & License", "parent": 1},
 {"id": 13, "rfrom": "*", "rto": "concepts/legacybrowsers.html", "name": "Legacy browser support", "parent": 1},
 
+{"id": 14, "rfrom": "*", "rto": "concepts/samplingrate.html", "name": "Sampling-Rate", "parent": 1},
+
 {"id": 20, "rfrom": "*", "rto": "#", "name": "Visualisation Components:"},
 {"id": 21, "rfrom": "*", "rto": "visualisation/present/index.html", "name": "Present", "parent": 20},
 {"id": 22, "rfrom": "*", "rto": "visualisation/clock/index.html", "name": "Clock", "parent": 20},
@@ -39,6 +41,7 @@
 {"id": 68, "rfrom": "*", "rto": "input/comments/index.html", "name": "Comments", "parent": 60},
 {"id": 69, "rfrom": "*", "rto": "input/labeling/index.html", "name": "Labeling", "parent": 60},
 {"id": 70, "rfrom": "*", "rto": "input/jsonreader/index.html", "name": "JsonReader", "parent": 60},
+{"id": 71, "rfrom": "*", "rto": "input/dataselect/index.html", "name": "Dataselect", "parent": 60},
 
 {"id": 80, "rfrom": "*", "rto": "#", "name": "Userinterface Components:"},
 {"id": 81, "rfrom": "*", "rto": "userinterface/navigation/index.html", "name": "Navigation", "parent": 80},
@@ -63,6 +66,7 @@
 {"id": 102, "rfrom": "*", "rto": "media/preview/index.html", "name": "Mediapreview", "parent": 100},
 {"id": 103, "rfrom": "*", "rto": "media/player/index.html", "name": "Mediaplayer", "parent": 100},
 {"id": 104, "rfrom": "*", "rto": "media/editor/index.html", "name": "Mediaeditor", "parent": 100},
+{"id": 105, "rfrom": "*", "rto": "media/collage/index.html", "name": "Collage", "parent": 100},
 
 {"id": 200, "rfrom": "*", "rto": "#", "name": "Algorithms:"},
 {"id": 201, "rfrom": "*", "rto": "algorithms/constraintsolver.html", "name": "ConstraintSolver", "parent": 200},
