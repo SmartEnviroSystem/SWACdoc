@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>SWAC - dataselect - Example 6: Page through days, months and years</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <link rel="icon" type="image/png" sizes="32x32" href="../../../files/icons/32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="../../../files/icons/16x16.png">
+        <link rel="stylesheet" type="text/css" href="../../../css/global.css">
+
+        <link rel="stylesheet" type="text/css" href="/SWAC/swac/libs/uikit/css/uikit.min.css">
+        <script src="/SWAC/swac/libs/uikit/js/uikit.min.js"></script>
+        <script src="/SWAC/swac/libs/uikit/js/uikit-icons.min.js"></script>
+        <script src="/SWAC/swac/swac.js" type="module"></script>
+        <script src="../../../js/input/dataselect/example6.js"></script>
+    </head>
+    <body>
+        <header id="head_navigation" swa="Navigation FROM routes.json"></header>
+        <article>
+            <h1>Example 6: Page through days, months and years</h1>
+            <p>With showPeriodInputs false the inputs for from and till are hidden. The period is only
+                chosen with the unit (day, month or year, option periodUnits) and the arrows next to it.
+                The unit selection names the shown period, e.g. "Month: November 2026".
+                <br>periodUnit presets the current month here. Inside a form every step submits the form,
+                so the page can load the new period at once. This example shows the submitted selection.</p>
+            <form id="dataselect_example6_form">
+                <div id="dataselect_example6" swa="Dataselect FROM ../../../data/input/dataselect/devices.json OPTIONS dataselect_example6_options"></div>
+                <button type="submit" class="uk-button uk-button-primary uk-margin">Load</button>
+            </form>
+            <pre id="dataselect_example6_output">Select a dataset and page through the periods</pre>
+            <fieldset>
+                <legend>VIEW-Requestor</legend>
+                <pre><code class="lang-html">
+            &lt;form id="dataselect_example6_form"&gt;
+                &lt;div id="dataselect_example6" swa="Dataselect FROM ../../../data/input/dataselect/devices.json OPTIONS dataselect_example6_options"&gt;&lt;/div&gt;
+                &lt;button type="submit"&gt;Load&lt;/button&gt;
+            &lt;/form&gt;
+                    </code></pre>
+            </fieldset>
+            <fieldset>
+                <legend>CONFIGURATION</legend>
+                <div id="dataselect_example6_conf" swa="Coder FROM ../../../js/input/dataselect/example6.js"></div>
+            </fieldset>
+            <fieldset>
+                <legend>DATASOURCE</legend>
+                <p>This example uses the same datasource as example 1.</p>
+                <div id="dataselect_example6_data" swa="Coder FROM ../../../data/input/dataselect/devices.json"></div>
+            </fieldset>
+        </article>
+        <footer>
+            <a href="../../about/privacy.html">Privacy policy / Datenschutzerklärung</a>
+            <a href="../../about/imprint.html">Imprint / Impressum</a>
+            <a class="toplink" href="#">Top</a>
+        </footer>
+    </body>
+</html>
