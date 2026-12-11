@@ -1,1 +1,1 @@
-<img src="nonexisting.jpg" alt="Example.myAlt">
+<img src="../../../files/icons/32x32.png" alt="Example.myAlt">

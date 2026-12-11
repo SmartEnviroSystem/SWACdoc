@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <title>SWAC - icon - Example 2: Show only icons for the "mimetype" attributes</title>
+        <title>SWAC - icon - Example 2: Visualise only the MIME type</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width,initial-scale=1.0">
         <link rel="icon" type="image/png" sizes="32x32" href="../../../files/icons/32x32.png">
@@ -19,9 +19,9 @@
         <header id="head_navigation" swa="Navigation FROM routes.json"></header>
         <article>
 
-            <h3>Example 2: Show only icons for the "mimetype" attributes</h3>
-            <p>You can choose which attribute of an dataset should be visualised.</p>
-            <div id="icon_example2" swa="Icon FROM ../../../data/visualisation/icon/example1/datasets.json"></div>
+            <h3>Example 2: Visualise only the MIME type</h3>
+            <p>Each dataset contains an id and a mimetype. The showAttributes option displays only mimetype as an icon. The id remains plain text.</p>
+            <div id="icon_example2" swa="Icon FROM ../../../data/visualisation/icon/example2/datasets.json"></div>
 
             <fieldset>
                 <legend>VIEW-Requestor</legend>
@@ -33,8 +33,7 @@
             </fieldset>
             <fieldset>
                 <legend>DATASOURCE</legend>
-                <p>This example uses same datasource as example 1.</p>
-                <div id="icon_example2_datasource" swa="Coder FROM ../../../data/visualisation/icon/example1/datasets.json"></div>
+                <div id="icon_example2_datasource" swa="Coder FROM ../../../data/visualisation/icon/example2/datasets.json"></div>
             </fieldset>
         </article>
         <footer>

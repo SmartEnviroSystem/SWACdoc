@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <title>SWAC - Translator - Example 2: Mark contents as translateable with translation file</title>
+        <title>SWAC - Translator - Example 2: Translate markup and attributes</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width,initial-scale=1.0">
         <link rel="icon" type="image/png" sizes="32x32" href="../../../files/icons/32x32.png">
         <link rel="icon" type="image/png" sizes="16x16" href="../../../files/icons/16x16.png">
         <link rel="stylesheet" type="text/css" href="../../../css/global.css">
+        <link rel="stylesheet" href="../../../css/translator-documentation.css">
 
         <link rel="stylesheet" type="text/css" href="/SWAC/swac/libs/uikit/css/uikit.min.css">
         <script src="/SWAC/swac/libs/uikit/js/uikit.min.js"></script>
@@ -16,47 +17,45 @@
         <header id="head_navigation" swa="Navigation FROM routes.json"></header>
         <article>
             <br><br>
-            <h1>Example 2: Mark contents as translateable with translation file</h1>
+            <h1>Example 2: Translate markup and attributes</h1>
             <div id="translator_example2" swa="Translator FROM ../../../data/userinterface/translator/example1/translation_files.json"></div>
-            <p>By useing the swac_lang HTML attribute you can define the content of 
-                tags and attributes as translatebale. This example shows on which 
-                tags and attributes translation is useable.</p>
+            <p>This example reuses the language list from Example 1. It shows a content marker, captions and input values, built-in translatable attributes, and an arbitrary attribute specified with swac_langattr.</p>
 
-            <br><b>Translate in Textblock:</b>
+            <br><b>Text block</b>
             <br><p swac_lang="Example.myTextblock">
-                This is my original text. It should be replaced if i choose a translation.
+                This text changes when you select a language.
             </p>
             <div id="coder_text_block" swa="Coder FROM ../../../files/coder/userinterface/translator/example2/text-block.html.txt"></div>
 
-            <br><b>Translate in link description</b>
+            <br><b>Link caption</b>
             <br><a href="#top">Example.myLinkCaption</a>
             <div id="coder_link_caption" swa="Coder FROM ../../../files/coder/userinterface/translator/example2/link-caption.html.txt"></div>
 
-            <br><b>Translate in labels</b>
+            <br><b>Label</b>
             <br><label class="uk-form-label">Example.myLabel</label>
             <div id="coder_label" swa="Coder FROM ../../../files/coder/userinterface/translator/example2/label.html.txt"></div>
 
-            <br><b>Translate in value attributes:</b>
+            <br><b>Button value</b>
             <br><input type="submit" class="uk-button" value="Example.myButtonCaption">
             <div id="coder_button_caption" swa="Coder FROM ../../../files/coder/userinterface/translator/example2/button-caption.html.txt"></div>
 
-            <br><b>Translate in title attributes:</b>
+            <br><b>Title attribute</b>
             <br><input class="uk-button" value="Hover this input" title="Example.myTitle">
-            <div id="coder_placeholder_attribute" swa="Coder FROM ../../../files/coder/userinterface/translator/example2/placeholder-attribute.html.txt"></div>
+            <div id="coder_title_attribute" swa="Coder FROM ../../../files/coder/userinterface/translator/example2/title-attribute.html.txt"></div>
 
-            <br><b>Translate in alt attributes:</b>
-            <br><img src="nonexisting.jpg" alt="Example.myAlt">
+            <br><b>Alternative text</b>
+            <br><img src="../../../files/icons/32x32.png" alt="Example.myAlt">
             <div id="coder_image_alt" swa="Coder FROM ../../../files/coder/userinterface/translator/example2/image-alt.html.txt"></div>
 
-            <br><b>Translate in uk-tooltip attributes:</b>
+            <br><b>Tooltip</b>
             <br><a href="#top" uk-tooltip="Example.myTooltip">Hover over this link</a>
             <div id="coder_tooltip" swa="Coder FROM ../../../files/coder/userinterface/translator/example2/tooltip.html.txt"></div>
 
-            <br><b>Translate placeholders:</b>
+            <br><b>Input placeholder</b>
             <br><input type="text" class="uk-input" placeholder="Example.myPlaceholder">
             <div id="coder_input_placeholder" swa="Coder FROM ../../../files/coder/userinterface/translator/example2/placeholder-attribute.html.txt"></div>
 
-            <br><b>Translate in any attribute:</b>
+            <br><b>Custom attribute</b>
             <br><a href="#" swac_langattr="data-translated:Example.myDataTranslated">Look at the data-translated attribute</a>
             <div id="coder_custom_attribute" swa="Coder FROM ../../../files/coder/userinterface/translator/example2/custom-attribute.html.txt"></div>
 
@@ -67,21 +66,17 @@
             </fieldset>
             <fieldset>
                 <legend>CONFIGURATION</legend>
-                <p>There is no configuration needed.</p>
+                <p>This example uses the default options.</p>
             </fieldset>
             <fieldset>
                 <legend>DATASOURCE</legend>
-                <p>The used translation_files.json defines the available translations. 
-                    It contains one object for each translations. Each translation 
-                    file is for one language and must contain the language code 
-                    at the end of the file name.
-                    <br>The path is given as path from the app_root (this is configured in the configuration.js or automatically detected)</p>
+                <p>The language list uses swac_lng and a swac_files array. Paths are relative to the application root.</p>
                 <div id="translator_example2_datasource" swa="Coder FROM ../../../data/userinterface/translator/example1/translation_files.json"></div>
 
-                <p>English translation file</p>
+                <p>English translation file:</p>
                 <div id="translator_example2_translation_en" swa="Coder FROM ../../../data/userinterface/translator/example1/Example_en.js"></div>
 
-                <p>German translation file</p>
+                <p>German translation file:</p>
                 <div id="translator_example2_translation_de" swa="Coder FROM ../../../data/userinterface/translator/example1/Example_de.js"></div>
             </fieldset>
         </article>

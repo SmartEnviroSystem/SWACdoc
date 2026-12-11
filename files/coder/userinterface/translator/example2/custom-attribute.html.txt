@@ -1,1 +1,1 @@
-<a href="#" swac_langattr="data-translated:Example.myDataTranslated"">Look at the data-translated attribute<a>
+<a href="#" swac_langattr="data-translated:Example.myDataTranslated">Look at the data-translated attribute</a>

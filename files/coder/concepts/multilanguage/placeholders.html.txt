@@ -1,0 +1,26 @@
+<h4>Replace the content of an element</h4>
+<p>Put a key in <code>swac_lang</code>. SWAC replaces the element's content. Keep controls or markup that must survive outside that element.</p>
+<p id="multilanguage_text" swac_lang="multilanguage_text">Choose a language.</p>
+
+<h4>Translate a plain caption or input value</h4>
+<p>Use the key as the plain content of a button, label, legend, option, link, list item, description-list entry or table heading. For input buttons and submit inputs, use the key as the value.</p>
+<div class="uk-grid-small uk-child-width-1-2@s" uk-grid>
+    <div><strong>Button</strong><br><button type="button" class="uk-button uk-button-default">multilanguage_caption</button></div>
+    <div><strong>Label</strong><br><label>multilanguage_caption</label></div>
+    <div><strong>Legend and option</strong><fieldset><legend>multilanguage_caption</legend><select aria-label="Caption example"><option>multilanguage_caption</option></select></fieldset></div>
+    <div><strong>Link</strong><br><a href="#app-language-file">multilanguage_caption</a></div>
+    <div><strong>List item</strong><ul><li>multilanguage_caption</li></ul></div>
+    <div><strong>Description-list entry</strong><dl><dt>Caption example</dt><dd>multilanguage_caption</dd></dl></div>
+    <div><strong>Table heading</strong><table class="uk-table uk-table-small"><thead><tr><th>multilanguage_caption</th></tr></thead></table></div>
+    <div><strong>Input buttons</strong><br><input type="button" class="uk-button uk-button-default" value="multilanguage_button"> <input type="submit" class="uk-button uk-button-default" value="multilanguage_button"></div>
+</div>
+
+<h4>Translate a standard attribute</h4>
+<p>Put the key directly in <code>placeholder</code>, <code>title</code>, <code>alt</code>, <code>uk-tooltip</code> or <code>data-label</code>.</p>
+<input id="multilanguage_search" class="uk-input uk-form-width-medium" aria-label="Example search field" placeholder="multilanguage_search">
+<span id="multilanguage_hint" title="multilanguage_title" uk-tooltip="multilanguage_title" data-label="multilanguage_caption">Example tooltip</span>
+<img id="multilanguage_image" src="../../files/icons/32x32.png" alt="multilanguage_alt" width="32" height="32">
+
+<h4>Translate other attributes</h4>
+<p>Use <code>swac_langattr</code> with space-separated <code>attribute:key</code> pairs. Inspect the help button to see both translated attributes.</p>
+<button id="multilanguage_custom_attr" class="uk-button uk-button-default" type="button" swac_langattr="aria-label:multilanguage_custom data-help:multilanguage_custom">Help attributes</button>

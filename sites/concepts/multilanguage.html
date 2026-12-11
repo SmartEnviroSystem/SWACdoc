@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <title>SWAC - multi language support</title>
+        <title>SWAC - Multilanguage support</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width,initial-scale=1.0">
         <link rel="icon" type="image/png" sizes="32x32" href="../../files/icons/32x32.png">
         <link rel="icon" type="image/png" sizes="16x16" href="../../files/icons/16x16.png">
         <link rel="stylesheet" type="text/css" href="../../css/global.css">
+        <link rel="stylesheet" href="../../css/translator-documentation.css">
 
         <link rel="stylesheet" type="text/css" href="/SWAC/swac/libs/uikit/css/uikit.min.css">
         <script src="/SWAC/swac/libs/uikit/js/uikit.min.js"></script>
@@ -14,204 +15,73 @@
         <script src="/SWAC/swac/swac.js" type="module"></script>
 
         <!-- Datasources -->
-        <script src="../../js/concepts/multilanguage.js"></script>
+        <script defer src="../../js/concepts/multilanguage.js"></script>
     </head>
     <body>
         <header id="head_navigation" swa="Navigation FROM routes.json"></header>
         <article>
-            <h1>Use youre favourite language</h1>
-            <p>SWAC includes multi language support for the whole page.
-                <br>Each component has a language directory where language files for
-                a concrete language is stored. For example langs/de.js.
-                <br>The language file is automatically loaded with the component and the
-                language is automatically choosen useing the browser options.
-                <br>However it can be overwritten by setting SWAC.config.lang in 
-                the confguration.</p>
+            <h1>Multilanguage support</h1>
+            <p>SWAC looks up translation keys in the active language. Use the language selector to switch between English and German in the examples below.</p>
+            <div id="multilanguage_translator" swa="Translator FROM ../../data/languages/translation_files.json"></div>
+            <div id="multilanguage_translator_html" swa="Coder FROM #multilanguage_translator"></div>
+            <p><a href="../userinterface/translator/index.html">Translator</a> provides the language selector. SWAC starts with the language in <code>configuration.js</code>, or with the browser language if none is configured. Translator can change the active language and remembers the selection in local storage.</p>
 
-            <h2>Useing language entries</h2>
-            <p>To use a language entry in your skin (HTML fragment) there are a 
-                view options. The swac_lang attribute can be used on any tag to 
-                translate the contents inside this tag with the expression identified 
-                by the id that is noted in the attribute.</p>
-
-            <div id="mytext_html" swa="Coder FROM #mytext"></div>
-
-            <div id="mytext" swa="Present FROM ../../data/exampledata_list.json">
-                Text: <span swac_lang="core.model_nodata">No data</span>
-            </div>
-
-            <p>In button, label, legend, option and a you can place the id directly inside the value-Attribute.</p>
-
-            <div id="coder_button_value" swa="Coder FROM ../../files/coder/concepts/multilanguage/button-value.html.txt"></div>
-
-            <input type="button" value="core.model_nodata">
-
-            <div id="coder_link_caption" swa="Coder FROM ../../files/coder/concepts/multilanguage/link-caption.html.txt"></div>
-
-            <a href="#">core.model_nodata</a>
-
-            <p>In the "placeholder", "title", "alt" and "uk-tooltip" attribute 
-                you can use the language id directly, too.</p>
-
-            <div id="coder_title_attribute" swa="Coder FROM ../../files/coder/concepts/multilanguage/title-attribute.html.txt"></div>
-
-            <a href="#" title="core.model_nodata">Look at the title attribute</a>
-
-            <p>To use multilanguage on any attributes, define the swac_langattr 
-                attribute and state there the attribute names and the language id.                
-            </p>
-
-            <div id="coder_custom_attribute" swa="Coder FROM ../../files/coder/concepts/multilanguage/custom-attribute.html.txt"></div>
-
-            <a href="#" swac_langattr="myattr:core.model_nodata">Look at the myattr attribute</a>
-
-            <h2>Custom messages for empty lists</h2>
-            <p>When a component uses the option showWhenNoData: true. There is automatically a
-                message generated about no data available, when there is no dataset. You can customise 
-                the message for each useage of a component. Create a language entry in the app_LNGCODE.js
-                with the id of the requestor with "_nodata" appended.</p>
-
-            <div id="coder_empty_data_message" swa="Coder FROM ../../files/coder/concepts/multilanguage/empty-data-message.html.txt"></div>
-
-            <pre><code class="lang-javascript">
-var app_en = {
-    mypersonalid_nodata: "My personal no data message"
-};
-        </code></pre>
-
-            <h2>Useing language entries in javascript code</h2>
-            <p>All laguage entries of the currently loaded language are available in
-                an global variable, too. Use SWAC_lang for access to the language 
-                entries. The current active langauge is accessable in dict attribute.</p>
-
-            <pre><code class="lang-javascript">
-window.swac.lang.dict.core.model.nodata;
-        </code></pre>
-
-            <a id="langtestlink" href="#">Show language entry >model.nodata<</a>
-            <script>
-                let langtestlink = document.getElementById('langtestlink');
-                langtestlink.addEventListener('click', function (evt) {
-                    evt.preventDefault();
-                    UIkit.modal.alert(window.swac.lang.dict.core.model_nodata);
-                });
-            </script>
-
-            <h2>Useing placeholders in language entires</h2>
-            <p>Some language entries have placeholders in it. You can fill this 
-                placeholders by useing the SWAC_language.replacePlaceholders function.</p>
-
-            <pre><code class="lang-javascript">
-// Language entry is defined as: moreerrors: "Es sind %number% weitere Fehler aufgetreten."
-let moreMsgs = window.swac.lang.dict.core.moreerrors;
-moreMsgs = window.swac.lang.replacePlaceholders(moreMsgs, 'number', 5);
-UIkit.modal.alert(moreMsgs);
-        </code></pre>
-
-            <a id="replacelink" href="#">Show language entry with replaced placeholder</a>
-            <script>
-                let replacelink = document.getElementById('replacelink');
-                replacelink.addEventListener('click', function (evt) {
-                    evt.preventDefault();
-                    let moreMsgs = window.swac.lang.dict.core.moreerrors;
-                    moreMsgs = window.swac.lang.replacePlaceholders(moreMsgs, 'number', 5);
-                    UIkit.modal.alert(moreMsgs);
-                });
-            </script>
-
-            <h2>Writing own language files</h2>
-            <p>You can add language files eayseily with some simplte javascript object.
-                <br>The file can have any name but must end with the short language abbrivation.
-                <br>Language files for components are name only with the language abbrivation and placed in the components lang folder.
-                <br>The content of the language file is a simple javascript object with a name corosponding to the components name or a free choosen name followed by _ and the language abbrivation.
-            </p>
-
-            <pre><code class="lang-javascript">
-var Mediacode_de = {
-    notitle: 'Kein Titel',
-    novideosupport: 'Ihr Browser unterstützt leider keine Videovidergabe.',
-    noaudiosupport: 'Ihr Browser unterstützt leider keine Audiovidergabe',
-};
-export default Mediacode_de;
-</code></pre>
-
-            <h2>Loading additional language files</h2>
-            <p>You can load additional language files. Those are applied automatically 
-                to the pages content after load.
-                <br>The path to the file does not contain the language abbrivation and the .js.
-                Also the objects name does not append the _ and the language abbrivation.</p>
-
-            <pre><code class="lang-javascript">
-window.onload = function () {
-    // Load language file for mediacode
-    SWAC.lang.loadTranslationFile('../swac/components/Mediaplayer/langs/mediacode', 'Mediacode').then(
-        function() {
-            window.swac.lang.translateAll(document);
-         });
-    );
-}
-        </code></pre>
-
-            <script>
-                window.onload = function () {
-                    window.swac.lang.loadTranslationFile('../swac/components/Mediaplayer/langs/mediacode', 'Mediacode').then(
-                            function () {
-                                window.swac.lang.translateAll(document);
-                            });
-                };
-            </script>
-
-            The translation of "no title" to your language is: <span swac_lang="Mediacode.notitle">No translation, sorry</span>
-
-            <h2>Useing app language file</h2>
-            <p>You can define and load a app language file. This must be called app and within app_LANGCODE.js. If you load it over
-                the above descriped way to load custom languages this file has a special possibility. It can overwrite any default 
-                language anetries from the component language files. To do so, just add an entry with the full qualified language entry
-                name from the component.</p>
-
-            <pre><code class="lang-javascript">
-var app_de = {
-    "myownentry": "This entry is a extra languge entry for your app it does not overwrite any entries from the components.",
-    "Edit.adddataset": "This entry overwrites the language entry from the Edit component."
-};
-export default app_de;
-        </code></pre>
-
-            <h2>Language depending formations</h2>
-            <p>SWAC language support allows number and date formation to users localised language.
-                Use the following HTML attributes to control the localisation:</p>
-            <table class="uk-table">
-                <caption></caption>
-                <thead>
-                    <tr>
-                        <th>Attribute</th>
-                        <th>Example</th>
-                        <th>Description</th>
-                    </tr>
-                </thead>
+            <div class="uk-overflow-auto">
+            <table class="uk-table uk-table-divider">
+                <caption>Translation file types</caption>
+                <thead><tr><th>Type</th><th>Location or loading method</th><th>Purpose</th><th>Example</th></tr></thead>
                 <tbody>
-                    <tr>
-                        <td>swac_lang_format</td>
-                        <td>swac_lang_format="decimal"</td>
-                        <td>Activates locale formation. Supported types are: decimal, datetime, date, time, day</td>
-                    </tr>
-                    <tr>
-                        <td>swac_round</td>
-                        <td>swac_round="2"</td>
-                        <td>In combination with swac_lang_format="decimal" rounds the value to the fixed number of digits.</td>
-                    </tr>
-                    <tr>
-                        <td>itemprop</td>
-                        <td>itemprop="price"</td>
-                        <td>RDF itemprop, activates translation for decimal without the need of swac_lang_format, if value is of: price</td>
-                    </tr>
+                    <tr><td><a href="#component-language-file">Component-Language-File</a></td><td><code>components/&lt;Component&gt;/langs/&lt;language&gt;.js</code></td><td>Default component labels</td><td><code>Present.value</code></td></tr>
+                    <tr><td><a href="#app-language-file">App-Language-File</a></td><td><code>/data/languages/app_&lt;language&gt;.js</code> in this documentation app, listed in the Translator data source</td><td>App-wide keys and component overrides</td><td><code>multilanguage_text</code> and <code>Present.property</code></td></tr>
+                    <tr><td><a href="#custom-language-file">Custom-Language-File</a></td><td>Load a file with <code>window.swac.lang.loadTranslationFile()</code></td><td>Additional namespaced entries</td><td><code>MediaDemo.noTitle</code></td></tr>
                 </tbody>
             </table>
+            </div>
 
+            <section id="component-language-file">
+                <h2>Component-Language-File</h2>
+                <p>SWAC loads the matching file from the component's <code>langs</code> directory when it loads the component. Each file exports a default object. The component name forms the namespace, so the <code>value</code> entry in Present is available as <code>Present.value</code>. If a language module cannot be loaded, SWAC tries English.</p>
+                <div id="multilanguage_present_en" swa="Coder FROM /SWAC/swac/components/Present/langs/en.js"></div>
+                <p>Live component label: <strong id="multilanguage_component_label" swac_lang="Present.value">Value</strong></p>
+            </section>
 
-            <h2>Change the language on the fly</h2>
-            <p>Language can be changed on the fly. The <a href="../userinterface/translator/index.html">translator component</a> provides 
-                a language change button.</p>
+            <section id="app-language-file">
+                <h2>App-Language-File</h2>
+                <p>Place application translations in ES modules named <code>app_en.js</code>, <code>app_de.js</code>, and so on. This project keeps them under <code>data/languages</code>. The language list explicitly loads them; the directory alone does not activate a translation. Each module exports a default object. Use one app module per language. Loading another module with the same namespace replaces that namespace rather than merging its keys.</p>
+                <div id="multilanguage_language_list" swa="Coder FROM ../../data/languages/translation_files.json"></div>
+                <div id="multilanguage_app_en" swa="Coder FROM ../../data/languages/app_en.js"></div>
+                <div id="multilanguage_app_de" swa="Coder FROM ../../data/languages/app_de.js"></div>
+                <p>App keys are looked up first. A literal key such as <code>"Present.property"</code> overrides the normal component label. Live override: <strong id="multilanguage_override" swac_lang="Present.property">Property</strong>.</p>
+
+                <h3>Translation placeholders in HTML</h3>
+                <div id="multilanguage_examples"></div>
+                <div id="multilanguage_markup_html" swa="Coder FROM ../../files/coder/concepts/multilanguage/placeholders.html.txt"></div>
+
+                <h3>Empty-data messages</h3>
+                <p>To translate an empty-data message, enable <code>showWhenNoData</code> and set <code>showWhenNoDataMsg</code> to a key from the app file. This requestor uses <code>multilanguage_empty_nodata</code>.</p>
+                <div id="multilanguage_empty" swa="Present FROM none"></div>
+                <div id="coder_empty_data_message" swa="Coder FROM #multilanguage_empty"></div>
+
+                <h3>Using language entries in JavaScript</h3>
+                <p>Wait for <code>swac_lang_loaded</code>, then call <code>window.swac.lang.getTranslationForId(key)</code> for the current text. It checks app overrides before looking up a qualified key. The active language is available as <code>window.swac.lang.activeLang</code> and its dictionary as <code>window.swac.lang.dict</code>. Use the lookup method to get the same resolution as the page.</p>
+                <p>This example reads the selected count, looks up the phrase again in the active language, and uses <code>replacePlaceholders(phrase, 'number', count)</code> to replace <code>%number%</code>. Switch languages or change the count and select Show message.</p>
+                <label for="multilanguage_count">Message count</label>
+                <input id="multilanguage_count" class="uk-input uk-form-width-small" type="number" min="0" value="5" required>
+                <button id="multilanguage_show" class="uk-button uk-button-default" type="button">Show message</button>
+                <p><output id="multilanguage_message" aria-live="polite"></output></p>
+                <div id="multilanguage_script" swa="Coder FROM ../../js/concepts/multilanguage.js"></div>
+
+                <h3>Locale-specific formats</h3>
+                <p>Mark values using <code>swac_lang_format</code> with <code>decimal</code>, <code>datetime</code>, <code>date</code>, <code>time</code>, or <code>day</code>. Use parseable numeric or ISO date values. SWAC also handles <code>swac_round</code> and <code>itemprop="price"</code> in its decimal formatting pass. See <a href="../userinterface/translator/example6.html">Translator Example 6</a> for a live comparison.</p>
+            </section>
+
+            <section id="custom-language-file">
+                <h2>Custom-Language-File</h2>
+                <p>Keep additional wording in a module such as <code>MediaDemo_en.js</code> with a default export. Pass the file prefix without <code>_en.js</code>, the lookup namespace, and the language to <code>loadTranslationFile()</code>. A prefix that ends in a slash loads <code>en.js</code> directly inside that directory.</p>
+                <p>The JavaScript example above loads the MediaDemo module after a language change and calls <code>translateAll(document)</code> when it is ready. The same module is displayed below.</p>
+                <p>Live custom label: <strong id="multilanguage_custom_label" swac_lang="MediaDemo.noTitle">No title</strong></p>
+                <div id="multilanguage_custom_en" swa="Coder FROM /SWAC/swac/components/Mediaplayer/langs/mediacode_en.js"></div>
+            </section>
         </article>
         <footer>
             <a href="../about/privacy.html">Privacy policy / Datenschutzerklärung</a>

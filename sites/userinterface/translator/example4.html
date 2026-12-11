@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <title>SWAC - Translator - Example 4: Change component language with Translator</title>
+        <title>SWAC - Translator - Example 4: Translate component labels</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width,initial-scale=1.0">
         <link rel="icon" type="image/png" sizes="32x32" href="../../../files/icons/32x32.png">
         <link rel="icon" type="image/png" sizes="16x16" href="../../../files/icons/16x16.png">
         <link rel="stylesheet" type="text/css" href="../../../css/global.css">
+        <link rel="stylesheet" href="../../../css/translator-documentation.css">
 
         <link rel="stylesheet" type="text/css" href="/SWAC/swac/libs/uikit/css/uikit.min.css">
         <script src="/SWAC/swac/libs/uikit/js/uikit.min.js"></script>
@@ -16,35 +17,51 @@
         <header id="head_navigation" swa="Navigation FROM routes.json"></header>
         <article>
             <br><br>
-            <h1>Example 4: Change component language with Translator</h1>
-            <p>Many components come with their own language files and use language 
-            marks in their templates. With the Translator component these areas 
-            translated too.</p>
+            <h1>Example 4: Translate component labels</h1>
+            <p>Switch between English and German to translate the Present view and its labels. This table uses fixed translation keys in its headers so the captions update on every language change. The data values remain unchanged.</p>
             <div id="translator_example4" swa="Translator FROM ../../../data/userinterface/translator/example3/translation_files.json"></div>
             
-            <div id="translator_example4_present" swa="Present FROM ../../../data/userinterface/translator/example4/example_datasets.json TEMPLATE table_for_all_datasets"></div>
+            <div id="translator_example4_present" class="uk-overflow-auto" swa="Present FROM ../../../data/userinterface/translator/example4/example_datasets.json">
+                <table class="uk-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th swac_lang="name">Name</th>
+                            <th swac_lang="doubleval">Double value</th>
+                            <th swac_lang="intval">Integer value</th>
+                            <th swac_lang="boolval">Boolean value</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="swac_repeatForSet">
+                            <td>{id}</td>
+                            <td>{name}</td>
+                            <td>{doubleval}</td>
+                            <td>{intval}</td>
+                            <td>{boolval}</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
             <fieldset>
                 <legend>VIEW-Requestor</legend>
                 <div id="translator_example4_html" swa="Coder FROM #translator_example4"></div>
 
+                <div id="translator_example4_present_html" swa="Coder FROM #translator_example4_present"></div>
             </fieldset>
             <fieldset>
                 <legend>CONFIGURATION</legend>
-                <p>There is no configuration needed.</p>
+                <p>This example uses the default options.</p>
             </fieldset>
             <fieldset>
                 <legend>DATASOURCE</legend>
-                <p>The used translation_files.json defines the available translations. 
-                    It contains one object for each translations. Each translation 
-                    file is for one language and must contain the language code 
-                    at the end of the file name.
-                    <br>The path is given as path from the app_root (this is configured in the configuration.js or automatically detected)</p>
+                <p>The language list uses swac_lng and a swac_files array. Paths are relative to the application root.</p>
                 <div id="translator_example3_datasource" swa="Coder FROM ../../../data/userinterface/translator/example3/translation_files.json"></div>
 
-                <p>English translation file</p>
+                <p>English translation file:</p>
                 <div id="translator_example3_translation_en" swa="Coder FROM ../../../data/userinterface/translator/example3/app_en.js"></div>
 
-                <p>German translation file</p>
+                <p>German translation file:</p>
                 <div id="translator_example3_translation_de" swa="Coder FROM ../../../data/userinterface/translator/example3/app_de.js"></div>
             </fieldset>
         </article>
