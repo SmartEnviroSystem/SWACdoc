@@ -1,0 +1,3 @@
+<div class="swac_dontdisplay swac_legacy">
+    This content is only viewd to legacy browsers
+</div>

@@ -1,0 +1,2 @@
+<button id="dataaggregation_example1_run">Aggregate data</button>
+<pre id="dataaggregation_example1_result"></pre>

@@ -1,0 +1,1 @@
+<a href="#top" uk-tooltip="Example.myTooltip">Hover over this link<a>

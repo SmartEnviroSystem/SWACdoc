@@ -1,0 +1,1 @@
+<label class="uk-form-label">Example.myLabel</label>

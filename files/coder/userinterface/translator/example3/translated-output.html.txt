@@ -1,0 +1,4 @@
+<p swac_lang="name">To be replaced by name</p>
+<p swac_lang="doubleval">To be replaced by doubleval</p>
+<p swac_lang="intval">To be replaced by intval</p>
+<p swac_lang="boolval">To be replaced by boolval</p>

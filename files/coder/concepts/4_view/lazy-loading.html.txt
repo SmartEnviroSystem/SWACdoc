@@ -1,0 +1,16 @@
+<div id="view_example6" swa="Present FROM ../../data/concepts/view_example6.json">
+    <div class="swac_repeatForSet">
+        <b>Image</b>
+        <br><picture>
+            <img data-src="{image}" height="200" width="200" alt="Image not loaded">
+        </picture>
+        <br><b>Audio</b>
+        <br><audio controls>
+            <source data-src="{audio}" type="audio/mp3">
+        </audio>
+        <br><b>Video</b>
+        <br><video controls>
+            <source data-src="{video}" type="video/mp4">
+        </video>
+        </div>
+</div>

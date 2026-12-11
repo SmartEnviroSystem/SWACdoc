@@ -1,0 +1,4 @@
+<div uk-grid>
+    <div id="edit_example5" swa="Edit FROM ../../data/input/edit/example5.json"></div>
+    <div id="example5_editortarget">When you click a entry the editor should apear here.</div>
+</div>

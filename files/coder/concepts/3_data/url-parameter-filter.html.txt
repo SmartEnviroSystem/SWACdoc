@@ -1,0 +1,1 @@
+<div id="data_example12" swa="Present FROM observedobject WHERE filter=id,eq,{{id}}"></div>

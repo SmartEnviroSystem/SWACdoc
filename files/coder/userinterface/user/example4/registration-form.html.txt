@@ -1,0 +1,13 @@
+<div id="create_user" swa="Edit FROM ../../SmartUser/smartuser/user">
+    <form class="swac_repeatForSet swac_editForm">
+        <label class="uk-label" for="username">Username</label>
+        <br><input id="username" class="uk-input uk-form-width-medium" name="username" required>
+            <br>
+                <label class="uk-label" for="password">Password</label>
+                <br><input id="password" class="uk-input uk-form-width-medium" name="password" type="password" required>
+                ...
+            <div class="uk-margin">
+            <button class="uk-button uk-button-default swac_editSaveButton">Edit.save</button>
+        </div>
+    </form>
+</div>

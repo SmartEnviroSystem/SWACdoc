@@ -15,20 +15,12 @@
     </head>
     <body>
         <header id="head_navigation" swa="Navigation FROM routes.json"></header>
-        <article>
+        <article id="copy_example_article">
 
             <h3>Example 1: Copy simple static content</h3>
-            <pre><code class="lang-html">
-&lt;div id="tocopy_example1"&gt;
-            &lt;h1&gt;This content should be copied&lt;/h1&gt;
-            &lt;p&gt;Every static content can be copied. This example should be repeated 
-            directly after the horizontal line.&lt;/p&gt;
-        &lt;/div&gt;
-
-        &lt;hr&gt;
-
-&lt;div id="copy_example1" swa="Copy"&gt;&lt;/div&gt;
-            </code></pre>
+            <div id="tocopy_example1_html" swa="Coder FROM #copy_example_article&gt;#tocopy_example1"></div>
+            <div id="copy_separator_html" swa="Coder FROM #copy_example_separator"></div>
+            <div id="copy_example1_html" swa="Coder FROM #copy_example1"></div>
 
             <fieldset>
                 <legend>CONFIGURATION</legend>
@@ -42,7 +34,7 @@
                     directly after the horizontal line.</p>
             </div>
 
-            <hr>
+            <hr id="copy_example_separator">
 
             <div id="copy_example1" swa="Copy"></div>
 

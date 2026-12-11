@@ -1,0 +1,6 @@
+<div id="nested_example1" swa="Present FROM ../../data/exampledata_object.json">
+    <div class="swac_repeatForSet">
+        The dataset {name} (id: {id}) has a empty sub component:
+        <div id="nested_example1_child_{id}" swa="Present FROM none" parentFilter="id,eq,{id}" childFilter="ref_id,eq,{id}"></div>
+    </div>
+</div>

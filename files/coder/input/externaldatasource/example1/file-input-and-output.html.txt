@@ -1,0 +1,2 @@
+<input id="externaldatasource_example1_file" type="file" accept="application/json,.json">
+<pre id="externaldatasource_example1"></pre>

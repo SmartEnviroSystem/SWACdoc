@@ -23,9 +23,7 @@
             <h3>Example 1: Useing user login form</h3>
             <p>This example shows an login form that can be placed everywhere on your page.</p>
 
-            <pre><code class="lang-html">
-&lt;div id="userexample1" swa="User TEMPLATE user_form"&gt;&lt;/div&gt;
-        </code></pre>
+            <div id="coder_login_form" swa="Coder FROM ../../../files/coder/userinterface/user/index/login-form.html.txt"></div>
             <pre><code class="lang-javascript">
 window['user_options'] = {
     loginURL: '../../data/userinterface/user/exampleuserdata.json'   // URL where to verify user
@@ -38,9 +36,7 @@ window['user_options'] = {
             <p>This example hides the page contents behind a overlay that prompts 
             the user to login. After login the page is shown.</p>
 
-            <pre><code class="lang-html">
-&lt;div id="userexample2" swa="User TEMPLATE user_modal"&gt;&lt;/div&gt;
-        </code></pre>
+            <div id="coder_login_modal" swa="Coder FROM ../../../files/coder/userinterface/user/example2/login-modal.html.txt"></div>
             <pre><code class="lang-javascript">
 window['user_options'] = {
     loginURL: '../../data/userinterface/user/exampleuserdata.json'
@@ -54,9 +50,7 @@ window['user_options'] = {
                 <br>Also this example demonstrates how you can set locations to 
                 that the user is redirected after login or logout.</p>
 
-            <pre><code class="lang-html">
-&lt;div id="user" swa="User"&gt;&lt;/div&gt;
-        </code></pre>
+            <div id="coder_default_user" swa="Coder FROM ../../../files/coder/userinterface/user/index/default-user.html.txt"></div>
             <pre><code class="lang-javascript">
 window['user_options'] = {
     loginURL: '../../data/userinterface/user/exampleuserdata.json',
@@ -92,21 +86,7 @@ window['user_options'] = {
             <br>Attribute "lang" stands for language and "parent_id" allows to set the id of the parent user (can be a group user)
             <br>
             <br>Sample code for useing the Edit component as registration form.
-            <pre><code class="lang-html">
-&lt;div id="create_user" swa="Edit FROM ../../SmartUser/smartuser/user"&gt;
-    &lt;form class="swac_repeatForSet swac_editForm"&gt;
-        &lt;label class="uk-label" for="username">Username&lt;/label&gt;
-        &lt;br&gt;&lt;input id="username" class="uk-input uk-form-width-medium" name="username" required&gt;
-            &lt;br&gt;
-                &lt;label class="uk-label" for="password">Password&lt;/label&gt;
-                &lt;br>&lt;input id="password" class="uk-input uk-form-width-medium" name="password" type="password" required&gt;
-                ...
-            &lt;div class="uk-margin"&gt;
-            &lt;button class="uk-button uk-button-default swac_editSaveButton">Edit.save&lt;/button&gt;
-        &lt;/div&gt;
-    &lt;/form&gt;
-&lt;/div&gt;
-        </code></pre>
+            <div id="coder_registration_form" swa="Coder FROM ../../../files/coder/userinterface/user/example4/registration-form.html.txt"></div>
             <br>Sample Edit component configuration for registration form:
             <pre><code class="lang-javascript">
 window['create_user_options'] = {
@@ -140,11 +120,7 @@ window['create_user_options'] = {
             
             <h3>Example 7: How to use userdata on page</h3>
             <p>Userdata is loaded after login and stored in localstorage. To use users data on the page, create tags with a class named user_ followed by the attribute you want to display on page.</p>
-            <pre><code class="lang-html">
-&lt;div class="user_firstname"&gt;&lt;/div&gt;
-&lt;div class="user_lastname"&gt;&lt;/div&gt;
-&lt;div class="user_otherattribute"&gt;&lt;/div&gt;
-            </code></pre>
+            <div id="coder_profile_fields" swa="Coder FROM ../../../files/coder/userinterface/user/example7/profile-fields.html.txt"></div>
             
             <h3>Example 8: Check if user is logged in and use usersdata</h3>
             <p>You can request the user component to get information about the currently logged in user.</p>
@@ -160,9 +136,7 @@ if(userElem?.swac_comp.userData) {
             
             <h3>Example 9: Integrate user form in menu</h3>
             <p>Useing the default template the user form is automatically integrated into the menu, if you use the nav component too.</p>
-            <pre><code class="lang-html">
-&lt;div id="userexample9" swa="User"&gt;&lt;/div&gt;
-        </code></pre>
+            <div id="coder_menu_integration" swa="Coder FROM ../../../files/coder/userinterface/user/index/menu-integration.html.txt"></div>
             <a href="user_example9.html" target="_blank">Open example</a>
             
         </article>

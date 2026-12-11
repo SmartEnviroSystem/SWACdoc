@@ -1,0 +1,3 @@
+<p swac_lang="Example.myTextblock">
+    This is my original text. It should be replaced if i choose a translation.
+</p>

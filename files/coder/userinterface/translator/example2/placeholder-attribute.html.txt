@@ -1,0 +1,1 @@
+<input type="text" class="uk-input" placeholder="Example.myPlaceholder">

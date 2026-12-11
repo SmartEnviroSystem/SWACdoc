@@ -1,0 +1,1 @@
+<a href="#" swac_langattr="myattr:core.model_nodata">Look at the myattr attribute</a>

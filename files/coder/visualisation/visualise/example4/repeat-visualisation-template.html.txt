@@ -1,0 +1,10 @@
+<div id="example4_repeatvisualise" swa="Present FROM ../../data/visualise/visualsets.json">
+    <div class="swac_repeatForSet">
+        <div>
+            <b>Clouds:</b><span>{clouds}</span>
+            <br><b>Rain:</b><span>{rain}</span>
+        </div>
+        <!-- Do not use a FROM here to use only data from repeatedSet -->
+        <div id="visu_{id}" swa="Visualise OPTIONS example4_weathermeter_options"></div>
+    </div>
+</div>

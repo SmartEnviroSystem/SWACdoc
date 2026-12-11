@@ -8,10 +8,10 @@
         <link rel="icon" type="image/png" sizes="16x16" href="../../files/icons/16x16.png">
         <link rel="stylesheet" type="text/css" href="../../css/global.css">
 
-        <link rel="stylesheet" type="text/css" href="/SWAC/swac/libs/uikit/css/uikit.min.css">
-        <script src="/SWAC/swac/libs/uikit/js/uikit.min.js"></script>
-        <script src="/SWAC/swac/libs/uikit/js/uikit-icons.min.js"></script>
-        <script src="/SWAC/swac/swac.js" type="module"></script>
+        <link id="quickstart_uikit_style" rel="stylesheet" type="text/css" href="/SWAC/swac/libs/uikit/css/uikit.min.css">
+        <script id="quickstart_uikit_script" src="/SWAC/swac/libs/uikit/js/uikit.min.js"></script>
+        <script id="quickstart_uikit_icons" src="/SWAC/swac/libs/uikit/js/uikit-icons.min.js"></script>
+        <script id="quickstart_swac_module" src="/SWAC/swac/swac.js" type="module"></script>
 
         <!-- Datasources -->
         <script src="../../data/concepts/exampledata_list.js"></script>
@@ -34,12 +34,10 @@
                 needed.
                 <br>The icons.min.js you only need if you want to use the uikit icons.</p>
 
-            <pre>
-&lt;link rel="stylesheet" type="text/css" href="/SWAC/swac/libs/uikit/css/uikit.min.css"&gt;
-&lt;script src="/SWAC/swac/libs/uikit/js/uikit.min.js"&gt;&lt;/script&gt;
-&lt;script src="/SWAC/swac/libs/uikit/js/uikit-icons.min.js"&gt;&lt;/script&gt;
-&lt;script src="/SWAC/swac/swac.js" type="module"&gt;&lt;/script&gt;
-            </pre>
+            <div id="quickstart_uikit_style_html" swa="Coder FROM #quickstart_uikit_style"></div>
+            <div id="quickstart_uikit_script_html" swa="Coder FROM #quickstart_uikit_script"></div>
+            <div id="quickstart_uikit_icons_html" swa="Coder FROM #quickstart_uikit_icons"></div>
+            <div id="quickstart_swac_script_html" swa="Coder FROM #quickstart_swac_module"></div>
 
             <h2 class="uk-heading-divider">Step 2: Add your datasource</h2>
             <p>SWAC displays data on your page from datasources. Those datasources 
@@ -207,9 +205,7 @@ var exampledata_list = [
             <p>A SWAC requestor is an div tag with the swa attribute. The swa attribute
                 contains a short statement with the name of the component you want to use 
                 and the datasource name.</p>
-            <pre>
-&lt;div id="mylist" swa="Present FROM exampledata_list"&gt;&lt;/div&gt;
-            </pre>
+            <div id="documentlist_html" swa="Coder FROM #documentlist"></div>
             Will create a list that shows you all objects and their attribute values.
 
             <div id="documentlist" swa="Present FROM exampledata_list"></div>

@@ -1,0 +1,1 @@
+<a href="#" onclick="Navigation.routeTo('present.html', {id: myid});">Ein Linktext</a>

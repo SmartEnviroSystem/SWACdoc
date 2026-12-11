@@ -34,11 +34,7 @@
                 translate the contents inside this tag with the expression identified 
                 by the id that is noted in the attribute.</p>
 
-            <pre><code class="lang-html">
-&lt;div id="mytext" swa="Present FROM ../data/exampledata_list.json"&gt;
-   Text: &lt;span swac_lang="core.model_nodata"&gt;No data&lt;/span&gt;
-&lt;/div&gt;
-        </code></pre>
+            <div id="mytext_html" swa="Coder FROM #mytext"></div>
 
             <div id="mytext" swa="Present FROM ../../data/exampledata_list.json">
                 Text: <span swac_lang="core.model_nodata">No data</span>
@@ -46,24 +42,18 @@
 
             <p>In button, label, legend, option and a you can place the id directly inside the value-Attribute.</p>
 
-            <pre><code class="lang-html">
-&lt;input type="button" value="core.model_nodata"&gt;
-        </code></pre>
+            <div id="coder_button_value" swa="Coder FROM ../../files/coder/concepts/multilanguage/button-value.html.txt"></div>
 
             <input type="button" value="core.model_nodata">
 
-            <pre><code class="lang-html">
-&lt;a href="#"&gt;core.model_nodata&lt;/a&gt; 
-        </code></pre>
+            <div id="coder_link_caption" swa="Coder FROM ../../files/coder/concepts/multilanguage/link-caption.html.txt"></div>
 
             <a href="#">core.model_nodata</a>
 
             <p>In the "placeholder", "title", "alt" and "uk-tooltip" attribute 
                 you can use the language id directly, too.</p>
 
-            <pre><code class="lang-html">
-&lt;a href="#" title="core.model_nodata"&gt;Look at the title attribute&lt;/a&gt; 
-        </code></pre>
+            <div id="coder_title_attribute" swa="Coder FROM ../../files/coder/concepts/multilanguage/title-attribute.html.txt"></div>
 
             <a href="#" title="core.model_nodata">Look at the title attribute</a>
 
@@ -71,9 +61,7 @@
                 attribute and state there the attribute names and the language id.                
             </p>
 
-            <pre><code class="lang-html">
-&lt;a href="#" swac_langattr="myattr:core.model_nodata"&gt;Look at the myattr attribute&lt;/a&gt; 
-        </code></pre>
+            <div id="coder_custom_attribute" swa="Coder FROM ../../files/coder/concepts/multilanguage/custom-attribute.html.txt"></div>
 
             <a href="#" swac_langattr="myattr:core.model_nodata">Look at the myattr attribute</a>
 
@@ -83,9 +71,7 @@
                 the message for each useage of a component. Create a language entry in the app_LNGCODE.js
                 with the id of the requestor with "_nodata" appended.</p>
 
-            <pre><code class="lang-html">
-&lt;div id="mypesonalid" swa="Present FROM emptydata"&gt;&lt;/div&gt; 
-        </code></pre>
+            <div id="coder_empty_data_message" swa="Coder FROM ../../files/coder/concepts/multilanguage/empty-data-message.html.txt"></div>
 
             <pre><code class="lang-javascript">
 var app_en = {

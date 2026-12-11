@@ -1,0 +1,12 @@
+<div id="myskinnedlist_3" swa="Present FROM exampledata_list">
+    <table class="uk-table">
+        <thead>
+            <tr><th>Id</th><th>Subs Name</th><th>Subs value</th></tr>
+        </thead>
+        <tr class="swac_repeatForSet">
+            <td>{id}</td>
+            <td>{object.name}</td>
+            <td>{object.value}</td>
+        </tr>
+    </table>
+</div>

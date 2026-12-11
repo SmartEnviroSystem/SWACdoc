@@ -39,18 +39,14 @@
                 <br>The folowing examples shows example data in a default view 
                 with the Present component.
             </p>
-            <pre><code class="lang-html">
-&lt;div id="view_example_1" swa="Present FROM ../../data/concepts/view_example1.json"&gt;&lt;/div&gt;
-                    </code></pre>
+            <div id="view_example1_html" swa="Coder FROM #view_example1"></div>
             <div id="view_example1" swa="Present FROM ../../data/concepts/view_example1.json"></div>
 
             <h3>Additional predefined layouts</h3>
             <p>Some views come with more than one layout predefined. You can switch
                 the skin by adding the TEMPLATE section to your swa statement.
                 <br>The available templates are documented on the components documentation page.</p>
-            <pre><code class="lang-html">
-&lt;div id="view_example_2" swa="Present FROM ../../data/concepts/view_example1.json TEMPLATE card_per_dataset"&gt;&lt;/div&gt;
-                    </code></pre>
+            <div id="view_example2_html" swa="Coder FROM #view_example2"></div>
             <div id="view_example2" swa="Present FROM ../../data/concepts/view_example1.json TEMPLATE card_per_dataset"></div>
             <p>It's also possible to set the layout in views options.<p>
             <pre><code class="lang-javascript">
@@ -94,20 +90,7 @@ window['mycomp_options] = {
                 <br>
                 Lets use the present view as an example. Maybe we want to list
                 out data inside a table.</p>
-            <pre><code class="lang-html">
-&lt;div id="view_example3" swa="Present FROM ../../data/concepts/view_example1.json"&gt;
-    &lt;table class="uk-table"&gt;
-        &lt;thead&gt;
-            &lt;tr&gt;&lt;th&gt;Id&lt;/th&gt;&lt;th&gt;Name&lt;/th&gt;&lt;th&gt;Double value&lt;/th&gt;&lt;/tr&gt;
-        &lt;/thead&gt;
-        &lt;tr class="swac_repeatForSet"&gt;
-            &lt;td&gt;{id}&lt;/td&gt;
-            &lt;td&gt;{name}&lt;/td&gt;
-            &lt;td&gt;{doubleval}&lt;/td&gt;
-        &lt;/tr&gt;
-    &lt;/table&gt;
-&lt;/div&gt;  
-            </code></pre>
+            <div id="view_example3_html" swa="Coder FROM #view_example3"></div>
             <p>
                 The class swac_repeatForSet declares the tag as beeing rendered for each dataset.
                 <br>The placeolders {id}, {name} and {doubleval} are replaced by the datasets attributes.
@@ -132,17 +115,7 @@ window['mycomp_options] = {
                 repeated for every attribute. With the askerik placeholder {*} you 
                 mark the place where attributes value should be inserted and with 
                 {attrName} you can place the attributes name as well.</p>
-            <pre><code class="lang-html">
-            &lt;div id="view_example4" swa="Present FROM ../../data/concepts/view_example1.json"&gt;
-                &lt;table class="uk-table"&gt;
-                    &lt;tr class="swac_repeatForSet"&gt;
-                        &lt;td class="swac_repeatForValue" swac_id="{id}"&gt;
-                            &lt;span uk-tooltip="title: {attrName}">{*}&lt;/span&gt;
-                        &lt;/td&gt;
-                    &lt;/tr&gt;
-               &lt;/table&gt;
-            &lt;/div&gt;
-                    </code></pre>
+            <div id="view_example4_html" swa="Coder FROM #view_example4"></div>
             <div id="view_example4" swa="Present FROM ../../data/concepts/view_example1.json">
                 <table class="uk-table">
                     <tr class="swac_repeatForSet">
@@ -186,20 +159,7 @@ window['mycomp_options] = {
                 you see the subobject from attribute "object" displayed as json.
                 <br>To get the "name" and "value" information from that subobject use 
                 dot catination.</p>
-            <pre><code class="lang-html">
-&lt;div id="myskinnedlist_3" swa="Present FROM exampledata_list"&gt;
-    &lt;table class="uk-table"&gt;
-        &lt;thead&gt;
-            &lt;tr&gt;&lt;th&gt;Id&lt;/th&gt;&lt;th&gt;Subs Name&lt;/th&gt;&lt;th&gt;Subs value&lt;/th&gt;&lt;/tr&gt;
-        &lt;/thead&gt;
-        &lt;tr class="swac_repeatForSet"&gt;
-            &lt;td&gt;{id}&lt;/td&gt;
-            &lt;td&gt;{object.name}&lt;/td&gt;
-            &lt;td&gt;{object.value}&lt;/td&gt;
-        &lt;/tr&gt;
-    &lt;/table&gt;
-&lt;/div&gt;  
-            </code></pre>
+            <div id="coder_nested_attributes" swa="Coder FROM ../../files/coder/concepts/4_view/nested-attributes.html.txt"></div>
             <a href="4_view_example5.html">See working example here</a>
             
             <h3>Inserting media files</h3>
@@ -207,24 +167,7 @@ window['mycomp_options] = {
                 But to prevent uneccessery requests to the placeholder mark, place the 
                 url inside the data-src attribut instead of src. SWAC than lazy loads 
                 the media files.</p>
-            <pre><code class="lang-html">
-&lt;div id="view_example6" swa="Present FROM ../../data/concepts/view_example6.json"&gt;
-    &lt;div class="swac_repeatForSet"&gt;
-        &lt;b&gt;Image&lt;/b&gt;
-        &lt;br&gt;&lt;picture&gt;
-            &lt;img data-src="{image}" height="200" width="200" alt="Image not loaded"&gt;
-        &lt;/picture&gt;
-        &lt;br&gt;&lt;b>Audio&lt;/b&gt;
-        &lt;br&gt;&lt;audio controls&gt;
-            &lt;source data-src="{audio}" type="audio/mp3"&gt;
-        &lt;/audio&gt;
-        &lt;br&gt;&lt;b>Video&lt;/b&gt;
-        &lt;br&gt;&lt;video controls&gt;
-            &lt;source data-src="{video}" type="video/mp4"&gt;
-        &lt;/video&gt;
-        &lt;/div&gt;
-&lt;/div&gt;  
-            </code></pre>
+            <div id="coder_lazy_loading" swa="Coder FROM ../../files/coder/concepts/4_view/lazy-loading.html.txt"></div>
             <a href="4_view_example6.html">See working example here</a>
             
             <h3>Hierarchical ordering</h3>
@@ -235,22 +178,7 @@ window['mycomp_options] = {
                 <br>3. swac_forChilds. This class declears an element as "use this if there are childs and put the childs into there"
                 <br>4. swac_child. This class declares an element as "use this tag as representation, if the set is used as child".
                 <br>Best example is the nav view.</p>
-            <pre><code class="lang-html">
-            &lt;nav class="uk-navbar-container uk-box-shadow-medium uk-visible@s" uk-navbar&gt;
-                &lt;div class="uk-navbar-default"&gt;
-                    &lt;ul class="uk-navbar-nav"&gt;
-                        &lt;li class="swac_repeatForSet"&gt;
-                            &lt;a href="{rto}" swac_id="{id}" swac_parent="{parent}">{name}&lt;/a&gt;
-                            &lt;div class="uk-navbar-dropdown swac_forChilds"&gt;
-                                &lt;ul class="uk-nav uk-navbar-dropdown-nav"&gt;
-                                    &lt;li class="swac_child"&gt;&lt;a href="{rto}"&gt;{name}&lt;/a&gt;&lt;/li&gt;
-                                &lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/li&gt;
-                    &lt;/ul&gt;
-                &lt;/div&gt;
-            &lt;/nav&gt;
-                    </code></pre>
+            <div id="coder_navigation_template" swa="Coder FROM ../../files/coder/concepts/4_view/navigation-template.html.txt"></div>
             <a href="4_view_example7.html">See working example here</a>
             
             <h2 class="uk-heading-divider">Formating</h2>

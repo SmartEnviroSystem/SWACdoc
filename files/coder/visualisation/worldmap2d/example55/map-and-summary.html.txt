@@ -1,0 +1,2 @@
+<div id="worldmap2d_example55" swa="Worldmap2d FROM route_points.json"></div>
+<div id="worldmap2d_example55_summary"></div>

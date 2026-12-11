@@ -40,40 +40,30 @@
                 For example lets use the browsers information stored in the global
                 available navigator object.
             </p>
-            <pre><code class="lang-html">
-&lt;div id="data_example1" swa="Present FROM navigator"&gt;&lt;/div&gt;
-            </code></pre>
+            <div id="coder_navigator_object" swa="Coder FROM ../../files/coder/concepts/3_data/navigator-object.html.txt"></div>
             <a href="3_data_example1.html">See working example here</a>
 
             <h3>JSON file</h3>
             <p>As easy as you can use javascript objects as datasource, as easy it 
                 is to use a json file.</p>
-            <pre><code class="lang-html">
-&lt;div id="data_example2" swa="Present FROM ../../data/concepts/data_example2.json"&gt;&lt;/div&gt;
-            </code></pre>
+            <div id="coder_json_file" swa="Coder FROM ../../files/coder/concepts/3_data/json-file.html.txt"></div>
             <a href="3_data_example2.html">See working example here</a>
 
             <h3>REST resources</h3>
             <p>You can simply use REST resources as datasource, as long as they 
                 return JSON formatted data.</p>
-            <pre><code class="lang-html">
-&lt;div id="data_example3" swa="Present FROM /SmartData/smartdata/records/tbl_observedobject"&gt;&lt;/div&gt;
-            </code></pre>
+            <div id="coder_smartdata_endpoint" swa="Coder FROM ../../files/coder/concepts/3_data/smartdata-endpoint.html.txt"></div>
             <a href="3_data_example3.html">See working example here</a>
 
             <h3>XML files</h3>
             <p>As easy as you can use javascript objects as datasource, as easy it 
                 is to use a XML file. This way also RSS Feeds are supported.</p>
-            <pre><code class="lang-html">
-&lt;div id="data_example4" swa="Present FROM ../../data/concepts/data_example4.xml"&gt;&lt;/div&gt;
-            </code></pre>
+            <div id="coder_xml_file" swa="Coder FROM ../../files/coder/concepts/3_data/xml-file.html.txt"></div>
             <a href="3_data_example4.html">See working example here</a>            
 
             <h3>ICAL calender</h3>
             <p>SWAC supports useage of ical calendars.</p>
-            <pre><code class="lang-html">
-&lt;div id="data_example5" swa="Present FROM ../../data/concepts/ical.ics"&gt;&lt;/div&gt;
-            </code></pre>
+            <div id="coder_calendar_file" swa="Coder FROM ../../files/coder/concepts/3_data/calendar-file.html.txt"></div>
             <a href="3_data_example5.html">See working example here</a>
 
             <h3>Useing single datasources (URL)</h3>
@@ -128,17 +118,13 @@ SWAC_config.datasources = [
     }
 ];
             </code></pre>
-            <pre><code class="lang-html">
-&lt;div id="data_example10" swa="Present FROM tbl_observedobject"&gt;&lt;/div&gt;
-            </code></pre>
+            <div id="coder_collection" swa="Coder FROM ../../files/coder/concepts/3_data/collection.html.txt"></div>
             <a href="3_data_example10.html">See working example here</a>
 
             <h3>Get data with parameters</h3>
             <p>If you want to use a REST interface and give there options with it
                 simply add an WHERE clause to your swa statement.</p>
-            <pre><code class="lang-html">
-&lt;div id="data_example11" swa="Present FROM tbl_observedobject WHERE filter=id,eq,1"&gt;&lt;/div&gt;
-            </code></pre>
+            <div id="coder_filtered_collection" swa="Coder FROM ../../files/coder/concepts/3_data/filtered-collection.html.txt"></div>
             <a href="3_data_example11.html">See working example here</a>
 
             <h4>Excursion: Parameters into URL</h4>
@@ -153,25 +139,19 @@ SWAC_config.datasources = [
 
             <h3>Use parameter from page URL</h3>
             <p>If your option comes from the url you can simply use an placeholder.</p>
-            <pre><code class="lang-html">
-&lt;div id="data_example12" swa="Present FROM observedobject WHERE filter=id,eq,&#123;&#123;id&#125;&#125;"&gt;&lt;/div&gt;
-            </code></pre>
+            <div id="coder_url_parameter_filter" swa="Coder FROM ../../files/coder/concepts/3_data/url-parameter-filter.html.txt"></div>
             <a href="3_data_example12.html?id=1">See working example here</a>
 
             <h4 id="excursion_parameter_on_page">Excursion: Use parameters on page</h4>
             <p>Beside the useage in WHERE, parameters from URL can replace placeholder marks everywhere on page, too.
                 <br>Note that placeholders in PRE-Elements are not replaced unless you added the attribute 'swac_allowReplace' to the element.</p>
-            <pre><code class="lang-html">
-&lt;span title="Also in title: &#123;&#123;id&#125;&#125;"&gt;You have inserted id: &#123;&#123;id&#125;&#125;&lt;/span&gt;
-            </code></pre>
+            <div id="coder_url_parameter_in_markup" swa="Coder FROM ../../files/coder/concepts/3_data/url-parameter-in-markup.html.txt"></div>
             <span title="Also in title: {{id}}">You have inserted id: {{id}}</span>
             <br><a href="3_data.html?id=3#excursion_parameter_on_page">Not seeing an id? Click here!</a>
 
             <h3>Use multiple parameters</h3>
             <p>You can use multiple parameters by listing them with the AND clause.</p>
-            <pre><code class="lang-html">
-&lt;div id="data_example13" swa="Present FROM tbl_observedobject WHERE filter=id,gt,5 AND filter=id,lt,10"&gt;&lt;/div&gt;
-            </code></pre>
+            <div id="coder_multiple_filters" swa="Coder FROM ../../files/coder/concepts/3_data/multiple-filters.html.txt"></div>
             <a href="3_data_example13.html">See working example here</a>
 
             <h3>Parameter from Configuration</h3>
@@ -188,9 +168,7 @@ SWAC_config.globalparams = {
             <h3>Use special parameters</h3>
             <p>There are some usefull build in parameters. Those replace placeholders with calculated values.
                 <br>See the network requests in your browsers development tools to see the effect on request uri.</p>
-            <pre><code class="lang-html">
-&lt;div id="data_example_15" swa="Present FROM ../../data/exampledata_object.json WHERE filter=ts,gt,&#123;&#123;date:m-1442&#125;&zwnj;&#125; AND filter=ts,lt,&#123;&#123;date:m-1438&#125;&zwnj;&#125;"&gt;&lt;/div&gt;
-            </code></pre>
+            <div id="coder_relative_date_filter" swa="Coder FROM ../../files/coder/concepts/3_data/relative-date-filter.html.txt"></div>
             <div id="data_example_15" swa="Present FROM ../../data/exampledata_object.json WHERE filter=ts,gt,{{date:m-1442}} AND filter=ts,lt,{{date:m-1438}}"></div>
 
             <table class="uk-table">
@@ -239,9 +217,7 @@ SWAC_config.globalparams = {
                 to an attribut by simply name it.
                 <br>Below is a very simple example of one dataset. Once as javascript
                 array and once as json.</p>
-            <pre><code class="lang-html">
-&lt;div id="data_example17" swa="Present FROM example_object"&gt;&lt;/div&gt;
-        </code></pre>
+            <div id="coder_global_object" swa="Coder FROM ../../files/coder/concepts/3_data/global-object.html.txt"></div>
             <a href="3_data_example17.html">See working example here</a>
 
             <h3>Array of objects / Datasets</h3>
@@ -249,9 +225,7 @@ SWAC_config.globalparams = {
                 a collection of datasets. You can simply create a collection of 
                 datasets by useing a javascript array or JSON array structure.</p>
 
-            <pre><code class="lang-html">
-&lt;div id="data_example18" swa="Present FROM example_list"&gt;&lt;/div&gt;
-        </code></pre>
+            <div id="coder_global_list" swa="Coder FROM ../../files/coder/concepts/3_data/global-list.html.txt"></div>
 
             <a href="3_data_example18.html">See working example here</a>
 
@@ -270,9 +244,7 @@ SWAC_config.globalparams = {
                 and all values displayed by a component are bound to these by a 
                 BindPoint.
                 <br>This has the effect, that values are consistent over any component.</p>
-            <pre><code class="lang-html">
-&lt;div id="data_example13" swa="Edit FROM routes.json"&gt;&lt;/div&gt;
-            </code></pre>
+            <div id="coder_editable_routes" swa="Coder FROM ../../files/coder/concepts/3_data/editable-routes.html.txt"></div>
             <a href="3_data_example20.html">See working example here</a>
 
             <h3>Useing databinding in your code</h3>
