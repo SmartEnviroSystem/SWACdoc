@@ -1,6 +1,8 @@
 {
     "VIS006": {
         "txt_title": "Visible light 0.6 µm (%)",
+        "unit": "%",
+        "txt_unit": "reflectance in percent",
         "txt_desc": "The reflectance is {voc}.",
         "txt_uknw": "unknown",
         "col_uknw": "#808080",
@@ -26,6 +28,8 @@
     },
     "IR_134": {
         "txt_title": "Infrared 13.4 µm (K)",
+        "unit": "K",
+        "txt_unit": "brightness temperature in kelvin",
         "txt_desc": "The brightness temperature is {voc}.",
         "txt_uknw": "unknown",
         "col_uknw": "#808080",
