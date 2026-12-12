@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="de">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>SWAC – RecurrenceSelector</title>
+        <link rel="icon" href="/SWACdoc/files/icons/32x32.png">
+        <link rel="stylesheet" href="/SWAC/swac/libs/uikit/css/uikit.min.css">
+        <link rel="stylesheet" href="/SWACdoc/css/global.css">
+        <script src="/SWAC/swac/libs/uikit/js/uikit.min.js"></script>
+        <script src="/SWAC/swac/swac.js" type="module"></script>
+    </head>
+    <body>
+        <header id="head_navigation" swa="Navigation FROM routes.json"></header>
+        <article class="uk-container">
+            <h1>RecurrenceSelector</h1>
+            <p>Cronjob Configurator - configures recurring jobs in Cron-format</p>
+            <div id="recurrence_languages" swa="Translator FROM /SWACdoc/sites/input/recurrenceselector/languages.json"></div>
+            <div id="recurrence" swa="RecurrenceSelector"></div>
+
+            <section class="uk-margin-large-top">
+                <h2>Use component</h2>
+                <pre><code class="lang-html">&lt;div id="recurrence" swa="RecurrenceSelector"&gt;&lt;/div&gt;</code></pre>
+                <h3>Enable the cron preview</h3>
+                <p>The preview is hidden by default. Set this option before SWAC loads the requestor.</p>
+                <pre><code class="lang-js">window.recurrence_options = { showCron: true };</code></pre>
+                <h2>Read CRON-Expression</h2>
+                <p>
+                    <code>value.cron</code> contains five cron fields, starting with minutes.
+                    The date limits are passed separately. The scheduler sets the time zone.
+                    <code>value.validFrom</code> and <code>value.validUntil</code> contain the date range as
+                     <code>YYYY-MM-DD</code>. The <code>to-date</code> is inclusive.
+                    Empty date ranges are <code>null</code>.
+                    If the input is invalid, <code>value</code> as a whole is <code>null</code>.
+                </p>
+                <h3>Read current value</h3>
+                <p>The example waits for the SWAC-Result for the demo element with ID <code>recurrence</code>.</p>
+                <pre><code class="lang-js">document.addEventListener('swac_recurrence_loaded', event =&gt; {
+    const schedule = event.detail.requestor.swac_comp.value;
+    console.log(schedule?.cron); // z. B. "0 8 * * 1"
+}, { once: true });</code></pre>
+
+                <h3>React to changes</h3>
+                <pre><code class="lang-js">const requestor = document.getElementById('recurrence');
+requestor.addEventListener('change', () =&gt; {
+    console.log(requestor.swac_comp.value?.cron ?? null);
+});</code></pre>
+            </section>
+        </article>
+        <footer>
+            <a href="/SWACdoc/sites/about/privacy.html">Datenschutzerklärung</a>
+            <a href="/SWACdoc/sites/about/imprint.html">Impressum</a>
+            <a class="toplink" href="#">Top</a>
+        </footer>
+    </body>
+</html>

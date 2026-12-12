@@ -13,6 +13,8 @@
 {"id": 12, "rfrom": "*", "rto": "concepts/libraries.html", "name": "Libraries & License", "parent": 1},
 {"id": 13, "rfrom": "*", "rto": "concepts/legacybrowsers.html", "name": "Legacy browser support", "parent": 1},
 
+{"id": 14, "rfrom": "*", "rto": "concepts/samplingrate.html", "name": "Sampling-Rate", "parent": 1},
+
 {"id": 20, "rfrom": "*", "rto": "#", "name": "Visualisation Components:"},
 {"id": 21, "rfrom": "*", "rto": "visualisation/present/index.html", "name": "Present", "parent": 20},
 {"id": 22, "rfrom": "*", "rto": "visualisation/clock/index.html", "name": "Clock", "parent": 20},
@@ -33,6 +35,7 @@
 {"id": 62, "rfrom": "*", "rto": "input/edit/index.html", "name": "Edit", "parent": 60},
 {"id": 63, "rfrom": "*", "rto": "input/select/index.html", "name": "Select", "parent": 60},
 {"id": 64, "rfrom": "*", "rto": "input/selectdatetime/index.html", "name": "Select Datetime", "parent": 60},
+{"id": 71, "rfrom": "*", "rto": "input/recurrenceselector/index.html", "name": "RecurrenceSelector", "parent": 60},
 {"id": 65, "rfrom": "*", "rto": "input/search/index.html", "name": "Search", "parent": 60},
 {"id": 66, "rfrom": "*", "rto": "input/question/index.html", "name": "Question", "parent": 60},
 {"id": 67, "rfrom": "*", "rto": "input/upload/index.html", "name": "Upload", "parent": 60},
