@@ -21,9 +21,13 @@
             <section class="uk-margin-large-top">
                 <h2>Use component</h2>
                 <pre><code class="lang-html">&lt;div id="recurrence" swa="RecurrenceSelector"&gt;&lt;/div&gt;</code></pre>
-                <h3>Enable the cron preview</h3>
-                <p>The preview is hidden by default. Set this option before SWAC loads the requestor.</p>
-                <pre><code class="lang-js">window.recurrence_options = { showCron: true };</code></pre>
+                <h3>Cron preview and manual input</h3>
+                <p>
+                    Use the <strong>Cron expression</strong> field to view or edit the generated expression.
+                    When the interval controls can represent the expression, they update to match it.
+                    More complex expressions appear as <strong>Cron expression</strong> in the interval menu.
+                    Changing the interval controls regenerates the expression. The date limits apply in both modes.
+                </p>
                 <h2>Read CRON-Expression</h2>
                 <p>
                     <code>value.cron</code> contains five cron fields, starting with minutes.
