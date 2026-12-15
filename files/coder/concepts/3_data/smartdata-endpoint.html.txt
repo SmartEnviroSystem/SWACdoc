@@ -1,0 +1,1 @@
+<div id="data_example3" swa="Present FROM /SmartData/smartdata/records/tbl_observedobject"></div>

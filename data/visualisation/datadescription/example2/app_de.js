@@ -1,5 +1,6 @@
 var app_de = {
     "doubleval_title": "Double-Wert",
+    "doubleval_unknown": "Unbekannter Wert",
     "doubleval_desc": "Ein Double-Wert",
     "doubleval_value_low": "Ein niedriger Wert",
     "doubleval_value_mid": "Ein mittlerer Wert",

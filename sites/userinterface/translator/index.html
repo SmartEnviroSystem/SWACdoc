@@ -7,6 +7,7 @@
         <link rel="icon" type="image/png" sizes="32x32" href="../../../files/icons/32x32.png">
         <link rel="icon" type="image/png" sizes="16x16" href="../../../files/icons/16x16.png">
         <link rel="stylesheet" type="text/css" href="../../../css/global.css">
+        <link rel="stylesheet" href="../../../css/translator-documentation.css">
 
         <link rel="stylesheet" type="text/css" href="/SWAC/swac/libs/uikit/css/uikit.min.css">
         <script src="/SWAC/swac/libs/uikit/js/uikit.min.js"></script>
@@ -18,41 +19,36 @@
         <header id="head_navigation" swa="Navigation FROM routes.json"></header>
         <article>
             <div id="explaincomponent" swa="ExplainComponents"></div>
-            <p>Translator component translates page contents with help of language files.
-                <br>The choosen language is rememberd for the next users visit.</p>
+            <p>Translator adds a language selector to a SWAC page. It loads language modules on demand, then switches the active language so SWAC can update the page and format marked values.</p>
+            <h2>Language list and modules</h2>
+            <p>Use one record per language. Set <code>swac_lng</code> to a short code such as <code>en</code> or <code>de</code> and <code>swac_files</code> to an array of JavaScript module paths relative to the application root. An empty array switches only the built-in translations. Name each module <code>Namespace_en.js</code> for its namespace and language and provide a default export. Modules named <code>app_en.js</code> add app-wide keys and can override qualified component keys.</p>
+            <p>Include an English record. The selector uses the browser language by default, strips its region suffix, and remembers a user selection in <code>localStorage</code>. It attempts to fall back to English if the initial language is unavailable.</p>
+            <p><code>lang</code> sets the initial language unless a previous selection exists. <code>showInNav</code> defaults to true and moves the selector into the Navigation add-ons when available. The <code>translatetools</code> and <code>translatetools_unsized</code> templates both supply <code>.swac_translator_lngsel</code>. Use one Translator per page because it looks up the selector at document level.</p>
+            <p>The selector calls <code>translate()</code> to load the selected modules and activate the language. In custom code, listen for <code>swac_lang_loaded</code> before reading translated content. This implementation declares <code>contentlang</code>, <code>translateAttrs</code> and <code>formatLocale</code>, but does not reliably use them to change how translations and formatting work. Use the HTML markers described in <a href="../../concepts/multilanguage.html">Multilanguage support</a>.</p>
 
             <h2>Examples</h2>
-            <h3>Example 1: Include localisation tools</h3>
-            <p>Include the localisation tools and use the defined languages and translations files.
-                <br>Allows users to select their language and changes the gui language on the fly.</p>
+            <h3>Example 1: Choose a language</h3>
+            <p>Switch languages to load the corresponding translation module.</p>
             <a href="example1.html" target="_blank">See working example</a>
 
-            <h3>Example 2: Mark contents as translateable with translation file</h3>
-            <p>By useing the swac_lang HTML attribute you can define the content of 
-                tags and attributes as translatebale. This example shows on which 
-                tags and attributes translation is useable.</p>
+            <h3>Example 2: Translate markup and attributes</h3>
+            <p>Translate element content, captions, input values, and attributes.</p>
             <a href="example2.html" target="_blank">See working example</a>
 
-            <h3>Example 3: Useing appwide language entries</h3>
-            <p>If you want to use a general translation without need to use a 
-                prefix, you can define an app language. This can be used to translate 
-                even attribute names.</p>
+            <h3>Example 3: Use application-wide keys</h3>
+            <p>Use keys from an app language file without a component namespace.</p>
             <a href="example3.html" target="_blank">See working example</a>
             
-            <h3>Example 4: Change component language with Translator</h3>
-            <p>Many components come with their own language files and use language 
-            marks in their templates. With the Translator component these areas 
-            translated too.</p>
+            <h3>Example 4: Translate component labels</h3>
+            <p>Switch between the built-in Present translations and the app labels for dataset attributes.</p>
             <a href="example4.html" target="_blank">See working example</a>
 
-            <h3>Example 5: Overwriting component default language entries with custom translations</h3>
-            <p>The translations delivered by the components can be overwritten. 
-                This example shows how.</p>
+            <h3>Example 5: Override component translations</h3>
+            <p>Override the built-in Present labels with fully qualified keys in an app language file.</p>
             <a href="example5.html" target="_blank">See working example</a>
 
-            <h3>Example 6: Language dependend locale formats</h3>
-            <p>Format of numbers and dates can be different from country to country.
-                <br>This aspect can be held by the language files, too.</p>
+            <h3>Example 6: Format values by locale</h3>
+            <p>Format the same numeric and date values in English and German.</p>
             <a href="example6.html" target="_blank">See working example</a>
         </article>
         <footer>

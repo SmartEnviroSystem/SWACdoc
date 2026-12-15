@@ -1,0 +1,4 @@
+<form id="dataselect_example6_form">
+    <div id="dataselect_example6" swa="Dataselect FROM ../../../data/input/dataselect/devices.json OPTIONS dataselect_example6_options"></div>
+    <button type="submit">Load</button>
+</form>
