@@ -1,0 +1,1 @@
+<div id="myPlugin_SubComponent" swa="Select FROM options.json"></div>

@@ -1,0 +1,3 @@
+<div class="user_firstname"></div>
+<div class="user_lastname"></div>
+<div class="user_otherattribute"></div>
