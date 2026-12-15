@@ -1,0 +1,3 @@
+<p swac_lang="Example.myTextblock">
+    This text changes when you select a language.
+</p>

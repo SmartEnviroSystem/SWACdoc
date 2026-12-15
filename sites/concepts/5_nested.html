@@ -28,14 +28,7 @@
             and every id must be unambiguous use the {id} from the parent dataset
             to identify the child component.</p>
 
-            <pre><code class="lang-html">
-&lt;div id="nested_example1" swa="Present FROM ../../data/exampledata_object.json"&gt;
-    &lt;div class="swac_repeatForSet"&gt;
-        The nested data of {name} is:
-        &lt;div id="nested_example1_child_{id}" swa="Present"&gt;&lt;/div&gt;
-    &lt;/div&gt;
-&lt;/div&gt;
-            </code></pre>
+            <div id="nested_example1_html" swa="Coder FROM #nested_example1"></div>
 
             <div id="nested_example1" swa="Present FROM ../../data/exampledata_object.json">
                 <div class="swac_repeatForSet">
@@ -49,14 +42,7 @@
                 of the parent its simple. Only put the child component in parents 
             template.</p>
             
-            <pre><code class="lang-html">
-&lt;div id="nested_example1" swa="Present FROM ../../data/exampledata_object.json"&gt;
-    &lt;div class="swac_repeatForSet"&gt;
-        The dataset {name} is one of:
-        &lt;div id="nested_example1_child_{id}" swa="Present FROM ../../data/exampledata_list.json"&gt;&lt;/div&gt;
-    &lt;/div&gt;
-&lt;/div&gt;
-            </code></pre>            
+            <div id="nested_example2_html" swa="Coder FROM #nested_example2"></div>
             
             <div id="nested_example2" swa="Present FROM ../../data/exampledata_object.json">
                 <div class="swac_repeatForSet">
@@ -70,14 +56,7 @@
                 <br>In folowing example only datasets are shown in the nested component,
             that have the value of parents set {id} in their attribute "simpleref".</p>
             
-            <pre><code class="lang-html">
-&lt;div id="nested_example1" swa="Present FROM ../../data/exampledata_object.json"&gt;
-    &lt;div class="swac_repeatForSet"&gt;
-        The dataset {name} (id: {id}) is refenced by set (over attribute simpleref):
-        &lt;div id="nested_example1_child_{id}" swa="Present FROM ../../data/exampledata_list.json WHERE filter=simpleref,eq,{id}"&gt;&lt;/div&gt;
-    &lt;/div&gt;
-&lt;/div&gt;
-            </code></pre>  
+            <div id="nested_example3_html" swa="Coder FROM #nested_example3"></div>
             
             <div id="nested_example3" swa="Present FROM ../../data/exampledata_object.json">
                 <div class="swac_repeatForSet">
@@ -92,14 +71,7 @@
             to create an empty component. This can be filled with data over javascript 
             later.</p>
             
-            <pre><code class="lang-html">
-&lt;div id="nested_example1" swa="Present FROM ../../data/exampledata_object.json"&gt;
-    &lt;div class="swac_repeatForSet"&gt;
-        The dataset {name} (id: {id}) has a empty sub component:
-        &lt;div id="nested_example1_child_{id}" swa="Present FROM none"&gt;&lt;/div&gt;
-    &lt;/div&gt;
-&lt;/div&gt;
-            </code></pre> 
+            <div id="nested_example4_html" swa="Coder FROM #nested_example4"></div>
             
             <div id="nested_example4" swa="Present FROM ../../data/exampledata_object.json">
                 <div class="swac_repeatForSet">
@@ -115,14 +87,7 @@
             <br>If you use this mechanism you can define rules, when to accept the 
             sets in your component. This works on nested components, too.</p>
             
-            <pre><code class="lang-html">
-&lt;div id="nested_example1" swa="Present FROM ../../data/exampledata_object.json"&gt;
-    &lt;div class="swac_repeatForSet"&gt;
-        The dataset {name} (id: {id}) has a empty sub component:
-        &lt;div id="nested_example1_child_{id}" swa="Present FROM none" parentFilter="id,eq,{id}" childFilter="ref_id,eq,{id}"&gt;&lt;/div&gt;
-    &lt;/div&gt;
-&lt;/div&gt;
-            </code></pre> 
+            <div id="coder_parent_and_child_filters" swa="Coder FROM ../../files/coder/concepts/5_nested/parent-and-child-filters.html.txt"></div>
             
         </article>
         <footer>
