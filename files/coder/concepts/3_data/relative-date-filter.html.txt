@@ -1,0 +1,1 @@
+<div id="data_example_15" swa="Present FROM ../../data/exampledata_object.json WHERE filter=ts,gt,{{date:m-1442}‌} AND filter=ts,lt,{{date:m-1438}‌}"></div>

@@ -1,0 +1,52 @@
+/* Loaded only by the Multilanguage, Translator and multilingual legend pages. */
+#head_navigation[swa^="Navigation"] {
+    height: auto;
+}
+
+#head_navigation .uk-navbar-right,
+#head_navigation .uk-navbar-nav {
+    flex-wrap: wrap;
+    gap: 0 8px;
+    min-width: 0;
+    max-width: 100%;
+}
+
+#head_navigation .uk-navbar-nav > li > a {
+    min-height: 52px;
+}
+
+article fieldset {
+    min-inline-size: 0;
+}
+
+article code {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+article .swac_coder_wrapper {
+    display: block;
+    max-inline-size: 100%;
+}
+
+article .swac_coder_wrapper pre {
+    max-inline-size: 100%;
+    overflow-x: auto;
+    padding-inline-end: 2rem;
+}
+
+article .swac_coder_wrapper pre code {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
+
+article section[id] {
+    scroll-margin-top: 13rem;
+}
+
+@media (max-width: 639px) {
+    article section[id] {
+        scroll-margin-top: 4rem;
+    }
+}

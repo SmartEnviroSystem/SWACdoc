@@ -1,0 +1,5 @@
+[
+  { "id": 1, "mimetype": "image/png" },
+  { "id": 2, "mimetype": "audio/mpeg" },
+  { "id": 3, "mimetype": "video/mp4" }
+]

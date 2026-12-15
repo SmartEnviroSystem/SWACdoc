@@ -1,0 +1,1 @@
+<script src="/SWAC/swac/legacybrowser.js"></script>

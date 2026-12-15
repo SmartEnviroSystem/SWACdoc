@@ -32,18 +32,14 @@
 
         <fieldset>
             <legend>VIEW-Requestor</legend>
-            <pre><code class="lang-html">
-&lt;div id="worldmap2d_example58" swa="Worldmap2d FROM ../../../data/visualisation/worldmap2d/example57/meteosat_timepoints.json"&gt;&lt;/div&gt;
-&lt;div id="worldmap2d_datadescription_example58" swa="Datadescription FROM ../../../data/visualisation/worldmap2d/example41/meteosat_datadescription.json"&gt;&lt;/div&gt;
-        </code></pre>
+            <div id="worldmap2d_example58_html" swa="Coder FROM #worldmap2d_example58"></div>
+            <div id="worldmap2d_datadescription_example58_html" swa="Coder FROM #worldmap2d_datadescription_example58"></div>
         </fieldset>
         <fieldset>
             <legend>CONFIGURATION</legend>
             <p>This example uses a static file that always delivers all datasets. With a datasource like SmartData only the
                 datasets of one timepoint are transferred. Then let the map start with the newest timepoint:</p>
-            <pre><code class="lang-html">
-&lt;div id="worldmap2d_example58" swa="Worldmap2d FROM myrasterdata WHERE order=ts,DESC AND size=144"&gt;&lt;/div&gt;
-        </code></pre>
+            <div id="coder_alternative_raster_source" swa="Coder FROM ../../../files/coder/visualisation/worldmap2d/example58/alternative-raster-source.html.txt"></div>
             <div id="worldmap2d_example58_conf" swa="Coder FROM ../../../js/visualisation/worldmap2d/example58.js"></div>
         </fieldset>
         <fieldset>
