@@ -1,0 +1,4 @@
+<div class="uk-child-width-expand@s" uk-grid>
+    <div id="datatransform_example2_edit" swa="Edit FROM ../../data/datatransform/datatransform_exampleA.json"></div>
+    <div id="datatransform_example2_view" swa="Present"></div>
+</div>

@@ -1,0 +1,1 @@
+<input class="uk-button" value="Hover this input" title="Example.myTitle">

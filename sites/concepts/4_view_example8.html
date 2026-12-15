@@ -36,29 +36,9 @@
 
             <fieldset>
                 <legend>VIEW-Requestor</legend>
-                <pre><code class="lang-html">
-&lt;div id="view_example8_1" swa="Present FROM http://localhost:8080/SmartDataTest/smartdata/records/tbl_observedobject?storage=smartmonitoring"&gt;
-    &lt;ol&gt;
-        &lt;li class="swac_repeatForSet" swac_id="{id}" swac_parent="{parent}"&gt;
-            {name}
-            &lt;ol class="swac_forChilds"&gt;
-                &lt;li class="swac_child" swac_id="{id}" swac_parent="{parent}"&gt;
-                    > {name}
-                    &lt;ol class="swac_forChilds"&gt;
-                        &lt;li class="swac_child" swac_id="{id}" swac_parent="{parent}"&gt;
-                            >> {name}
-                        &lt;/li&gt;
-                    &lt;/ol&gt;
-                &lt;/li&gt;
-            &lt;/ol&gt;
-       &lt;/li&gt;
-    &lt;/ol&gt;
-&lt;/div&gt;  
-        </code></pre>
+                <div id="view_example8_1_html" swa="Coder FROM #view_example8_1"></div>
                 The second component uses a where clause so got data is different from the first request even if its from same datasource:
-            <pre><code class="lang-html">
-&lt;div id="view_example8_2" swa="Present FROM http://localhost:8080/SmartDataTest/smartdata/records/tbl_observedobject?storage=smartmonitoring WHERE countonly=true"&gt;&lt;/div&gt;
-            </code></pre>
+            <div id="view_example8_2_html" swa="Coder FROM #view_example8_2"></div>
 
             </fieldset>
             <fieldset>
