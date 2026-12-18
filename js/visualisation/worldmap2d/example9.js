@@ -10,7 +10,7 @@ window['worldmap2d_example9_options'] = {
         },
         {
             url: '../../../data/visualisation/worldmap2d_3d/example9/hausumringe.geojson',
-            name: 'Hausumrine Sennestadt',
+            name: 'Hausumringe Sennestadt',
             zoomTo: false
         }
     ]
