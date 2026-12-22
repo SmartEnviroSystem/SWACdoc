@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <title>SWAC - Components - Example 5: Activate or deactivate components on conditions</title>
+        <title>SWAC - Components - Example 5: Conditional loading with activeOn</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width,initial-scale=1.0">
         <link rel="icon" type="image/png" sizes="32x32" href="../../files/icons/32x32.png">
@@ -17,11 +17,21 @@
         <header id="head_navigation" swa="Navigation FROM routes.json"></header>
 
         <article class="uk-article">
-            <a href="3_data.html">Back to data overview</a>
-            <h1 class="uk-article-title">Components Example 5: Activate or deactivate components on conditions</h1>
-            <p>When you want components only active in your app, when a condition is filled. 
-                You can use the activeOn option. It allowes definition of a datarequetor 
-                and the component is only is build up, when at least one dataset is returned.</p>
+            <a href="2_components.html#activeOn">Back to components overview</a>
+            <h1 class="uk-article-title">Components Example 5: Conditional loading with activeOn</h1>
+            <p>The <code>Present</code> component below displays “A single dataset”.
+                Two requests are involved. First, <code>activeOn.fromName</code> points to a
+                configuration file with one record. This allows SWAC to create the component.
+                The <code>FROM</code> clause in the HTML then supplies the data to display.</p>
+            <p>To try the inactive case, change the file name in the options to
+                <a href="../../js/concepts/2_components_example5_empty.json">2_components_example5_empty.json</a>
+                and reload. This file contains <code>[]</code>. SWAC skips the component
+                and dispatches <code>swac_components_example5_inactive</code> on the document.
+                A failed request is an error, not an empty result.</p>
+            <p>SWAC checks for a record, so even <code>{"active": false}</code> inside
+                an array counts as a match. If your data source supports filters, use
+                <code>fromWheres: {filter: 'active,eq,true'}</code> alongside <code>fromName</code>
+                to request only enabled records. The check runs at load time.</p>
 
             <fieldset>
                 <legend>VIEW-Requestor</legend>

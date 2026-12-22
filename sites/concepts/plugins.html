@@ -13,6 +13,7 @@
         <script src="/SWAC/swac/swac.js" type="module"></script>
 
         <script src="../../js/concepts/plugins.js"></script>
+        <script src="../../js/concepts/plugins_activeOn.js"></script>
         <script src="/SWAC/swac/libs/highlight/highlight.min.js"></script>
         <script>hljs.initHighlightingOnLoad();</script>
     </head>
@@ -44,7 +45,7 @@ window['sample_plugin_1_options'].plugins.set('SamplePlugin', {
 
             <div id="sample_plugin_1" swa="Sample"></div>
             
-            <h2>Setting plugin options</h2>
+            <h2 id="options">Setting plugin options</h2>
             <p>Options for a plugin are setted in the same way as options for components.
                 <br>You can store the options in an object placed in the browsers window variable.</p>
 
@@ -62,7 +63,22 @@ window['SamplePlugin_sample_plugin_2_options'] = {
 };
         </code></pre>
             
-            <div id="sample_plugin_2" swa="Sample"></div>
+            <a href="plugins_modal.html">Open the example with the modal dialog</a>
+
+            <h2 id="activeOn">Load a plugin conditionally</h2>
+            <p>The configuration below applies to the first example. The <code>Sample</code>
+                component loads independently. The plugin loads because
+                its <code>activeOn</code> request returns one record.</p>
+            <p>Set <code>active: true</code> in the component’s plugin map to let SWAC
+                check the plugin. With <code>active: false</code>, SWAC skips the plugin
+                before checking its options. Put <code>activeOn</code> in the plugin’s
+                own options, named <code>&lt;plugin id&gt;_&lt;component id&gt;_options</code>.</p>
+            <div id="conditional_sample_code" swa="Coder FROM #sample_plugin_1"></div>
+            <div id="conditional_sample_options_code" swa="Coder FROM ../../js/concepts/plugins_activeOn.js"></div>
+            <p>To skip the plugin, replace the file name with
+                <code>2_components_example5_empty.json</code> and reload. It contains an empty list.
+                To skip the entire component and all its plugins, set
+                <a href="3_components_example5.html">activeOn on the component</a> instead.</p>
         </article>
         <footer>
             <a href="../about/privacy.html">Privacy policy / Datenschutzerklärung</a>
