@@ -7,23 +7,14 @@ const collage_example4_sources = {
     file: {
         from: '../../../data/media/collage/example1/skyimages.json',
         wheres: ['order=ts,ASC'],
-        options: {},
         hasTimestamp: true,
         hint: '201 sky images with timestamp from a JSON file.'
     },
     nots: {
         from: '../../../data/media/collage/example2/skyimages.json',
         wheres: [],
-        options: {},
         hasTimestamp: false,
         hint: '60 sky images without timestamp, ordered by their id.'
-    },
-    smartdata: {
-        from: '/SmartDataHELIOS/smartdata/records/unimunic_asi',
-        wheres: ['storage=smartmonitoring', 'order=ts,ASC', 'includes=id,ts,origin_url'],
-        options: {pathAttr: 'origin_url'},
-        hasTimestamp: true,
-        hint: '1200 sky images with timestamp from SmartDataHELIOS. Needs Payara and the database like example 3.'
     }
 };
 const collage_example4_optnames = ['mode', 'pageSize', 'jumpSeconds', 'jumpImages', 'playInterval'];
@@ -33,9 +24,10 @@ const collage_example4_optnames = ['mode', 'pageSize', 'jumpSeconds', 'jumpImage
     let sourceName = collage_example4_sources[params.get('source')] ? params.get('source') : 'file';
     let source = collage_example4_sources[sourceName];
 
-    // Options that belong to the datasource, the others come from the URL
-    window['collage_example4_options'] = Object.assign({}, source.options);
-    let shownOptions = Object.assign({}, source.options);
+    // Without values from the form the page starts with all images of the file
+    let startOptions = params.has('source') || params.has('collage_example4_pageSize') ? {} : {pageSize: 201};
+    window['collage_example4_options'] = Object.assign({}, startOptions);
+    let shownOptions = Object.assign({}, startOptions);
     for (let curName of collage_example4_optnames) {
         let value = params.get('collage_example4_' + curName);
         if (value)
@@ -50,9 +42,8 @@ const collage_example4_optnames = ['mode', 'pageSize', 'jumpSeconds', 'jumpImage
     let form = document.getElementById('collage_example4_form');
     form.elements['source'].value = sourceName;
     for (let curName of collage_example4_optnames) {
-        let value = params.get('collage_example4_' + curName);
-        if (value)
-            form.elements['collage_example4_' + curName].value = value;
+        if (shownOptions[curName] !== undefined)
+            form.elements['collage_example4_' + curName].value = shownOptions[curName];
     }
 
     // Explain the datasource and switch off the jump field it does not use
