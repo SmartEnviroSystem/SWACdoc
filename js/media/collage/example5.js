@@ -1,14 +1,12 @@
 window['collage_example5_options'] = {
-    // All images of the collection are shown in one keogram
-    pageSize: 1200,
+    // All images of the file are shown in one keogram
+    pageSize: 201,
     // The stripe for the keogram and the image shown in large come from the same dataset
-    keogramAttr: 'keogram_column_png',
-    pathAttr: 'origin_url'
+    keogramAttr: 'keogram_column_png'
 };
 window['collage_example5_rows_options'] = {
-    pageSize: 1200,
-    keogramAttr: 'keogram_line_png',
-    pathAttr: 'origin_url'
+    pageSize: 201,
+    keogramAttr: 'keogram_line_png'
 };
 
 // The form changes both keograms
