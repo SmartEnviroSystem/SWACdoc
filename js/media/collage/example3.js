@@ -1,7 +1,6 @@
 window['collage_example3_options'] = {
-    pageSize: 12,
-    // The images of the datasets are available on the server of the LMU
-    pathAttr: 'origin_url'
+    // Show all images of the example data at once
+    pageSize: 201
 };
 
 // Show the images beginning at the timepoint from the form
