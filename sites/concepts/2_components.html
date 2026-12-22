@@ -113,10 +113,13 @@ window.swac.loadAlgorithm('AlgorithmsName','IdYouWantForTheAlgorithmInstance').t
                 There are special sets of features "plugins" that can be activated by 
                 the options. See <a href="plugins.html">Plugins</a></p>
 
-            <h2 class="uk-heading-divider">Activate or deactivate components on conditions</h2>
-            <p>When you want components only active in your app, when a condition is filled. 
-                You can use the activeOn option. It allowes definition of a datarequetor 
-                and the component is only is build up, when at least one dataset is returned.</p>
+            <h2 class="uk-heading-divider" id="activeOn">Load a component with activeOn</h2>
+            <p>Use <code>activeOn</code> to load a component only when a data request
+                returns at least one record. For example, a dashboard can show a panel
+                only if a configuration entry exists for it.</p>
+            <p>SWAC checks the request in the component options before creating the component.
+                With no <code>activeOn</code> option, loading proceeds as usual.
+                See also <a href="plugins.html#activeOn">conditional plugins</a>.</p>
             <div id="components_example5_configuration" swa="Coder FROM ../../js/concepts/2_components_example5.js"></div>
             <a href="3_components_example5.html">See working example here</a>
 
