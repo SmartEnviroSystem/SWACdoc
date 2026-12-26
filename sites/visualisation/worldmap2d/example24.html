@@ -11,13 +11,13 @@
         <link rel="stylesheet" type="text/css" href="/SWAC/swac/libs/uikit/css/uikit.min.css">
         <script src="/SWAC/swac/libs/uikit/js/uikit.min.js"></script>
         <script src="/SWAC/swac/swac.js" type="module"></script>
-        <script src="../../../js/visualisation/worldmap2d/example22.js"></script>
+        <script src="../../../js/visualisation/worldmap2d/example24.js"></script>
     </head>
     <body>
         <header id="head_navigation" swa="Navigation FROM routes.json"></header>
 
         <h3>Example 24: Interpolate values</h3>
-        <p>Values between points can be interpolated useing the Interpolator plugin. (Currently supports only data from geoJSON models)
+        <p>The Interpolator plugin estimates values between GeoJSON points using inverse distance weighting.
             <br></p>
         
         <div id="worldmap2d_example24" swa="Worldmap2d"></div>
@@ -32,7 +32,7 @@
         </fieldset>
         <fieldset>
             <legend>DATASOURCE</legend>
-            <p>There are 5 differend polygons given as geojson.</p>
+            <p>Click inside one of the five GeoJSON polygons to interpolate temperature and cloud cover from its vertices.</p>
         </fieldset>
 
         <footer>

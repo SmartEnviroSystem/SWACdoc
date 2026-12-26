@@ -1,0 +1,20 @@
+{
+    "objval.pos": {
+        "txt_title": "Positive value",
+        "values": {
+            "10": {
+                "txt": "Positive",
+                "col": "#157347"
+            }
+        }
+    },
+    "objval.neg": {
+        "txt_title": "Negative value",
+        "values": {
+            "-10": {
+                "txt": "Negative",
+                "col": "#b42318"
+            }
+        }
+    }
+}

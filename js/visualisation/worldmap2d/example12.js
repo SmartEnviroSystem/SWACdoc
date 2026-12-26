@@ -6,11 +6,12 @@ window['worldmap2d_example12_options'] = {
 // Specify the model file with at least url and name (Used in Layer selection).
 let modelFile = {
     url: '../../../data/visualisation/worldmap2d_3d/example12/gemeinden_nrw.geojson',
-    name: 'Borders of local communities NRW'
+    name: 'Borders of local communities NRW',
+    zoomTo: true
 };
 
-// New models can only be added, if
-document.addEventListener('uiComplete', function () {
+// Wait for this map to be ready before binding the controls.
+document.addEventListener('swac_worldmap2d_example12_complete', function () {
     // Register add function to custom button
     let addBtn = document.querySelector('.worldmap2d_example12_add');
     addBtn.addEventListener('click', function (evt) {

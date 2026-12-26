@@ -18,9 +18,9 @@
         <header id="head_navigation" swa="Navigation FROM routes.json"></header>
 
         <h1>Example 11: Add model files per input</h1>
-        <p>With the addModelFile function you simply add geo data files to the map.
-            <br>Worldmap2D tries to determine the type automatically. If this does not work, you will be asked to choose the type of model your expecting.
-            <br>See some tested model files below at the datasouces section.
+        <p>With the loadModelFile function you simply add geo data files to the map.
+            <br>Worldmap2D tries to determine the type automatically. If this does not work, you will be asked to choose the model type.
+            <br>See the sample paths in the datasource section below.
         </p>
 
         <div id="worldmap2d_example11" swa="Worldmap2d"></div>
@@ -35,34 +35,34 @@
         </fieldset>
         <fieldset>
             <legend>DATASOURCE</legend>
-            The datasource is a geotif file. This example is the "Netto-Grundwasserneubildung 2011-2020, Geo-TIFF" from NRD, Germany.
-            <br>Try it with: ../../data/visualisation/worldmap2d_3d/example6/stadtgebiet.geojson (Displays the city borders of Bielefeld)
-            <br>And with: ../../data/visualisation/worldmap2d_3d/example7/congress.zip (Asks for the type. Choose shapefile here)
-            <br>And with: ../../data/visualisation/worldmap2d_3d/example8/example_australia.tif (Displays Geotiff in Australia)
-            <br>And with: https://geoportal.bafg.de/arcgis1/rest/services/INSPIRE/Catchment/MapServer/exts/InspireView/service?VERSION=1.3.0&SERVICE=WMS&REQUEST=Getcapabilities (Displays water bodies)
-            <br>And with: https://api.openweathermap.org/data/2.5/box/city?bbox={lon-left},{lat-bottom},{lon-right},{lat-top},{zoom}&appid=API-KEY (viewport based GeoJSON, you must provide a valid API key)
-
+            Paste one of these local paths into the map input. The map zooms to the loaded model.
+            <ul>
+                <li>Bielefeld boundary: <code>../../../data/visualisation/worldmap2d_3d/example6/stadtgebiet.geojson</code></li>
+                <li>Congressional districts (select Shapefile): <code>../../../data/visualisation/worldmap2d_3d/example7/congress.zip</code></li>
+                <li>Australian raster: <code>../../../data/visualisation/worldmap2d_3d/example8/example_australia.tif</code></li>
+                <li>Weather snapshot: <code>../../../data/visualisation/worldmap2d_3d/example26/weather.geojson</code></li>
+            </ul>
+            For an online WMS, see the capabilities link below.
         </fieldset>
 
         <h2>WMS Support notes</h2>
-        <p>WMS (WebMapService) is a widly used standard for requesting tiles from geo information serves (such as arcgis).
-            SWAC currently supports following WMS urls:</p>
+        <p>Web Map Service (WMS) and ArcGIS REST endpoints can supply online map layers. Paste a link below into the model input. These services require an internet connection.</p>
         <h3>Capabilities-Link XML format</h3>
         <p>If a link to a capabilities XML file (like 
-            <a href="https://geoportal.bafg.de/arcgis1/rest/services/INSPIRE/Catchment/MapServer/exts/InspireView/service?VERSION=1.3.0&SERVICE=WMS&REQUEST=Getcapabilities">example</a>
-            )is provied, a popup displayes the known layers and let the user choose which of them to view.</p>
+            <a href="https://www.wms.nrw.de/geobasis/wms_nw_dtk?SERVICE=WMS&amp;REQUEST=GetCapabilities">example</a>
+            ), the dialog lists the layers available for display.</p>
 
         <h3>Capabilities-Link JSON format</h3>
         <p>If a link to a capabilities JSON file (like 
             <a href="https://www.gis.nrw.de/arcgis/rest/services/umwelt_uvo/wasser/MapServer?f=json&dpi=96&transparent=true&format=png8">example</a>
-            )is provied, a popup displayes the known layers and let the user choose which of them to view.</p>
+            ), the dialog lists the layers available for display.</p>
 
         <h3>Tile-Link example</h3>
         <p>If a link to a request of a concrete tile (like <a href="https://www.gis.nrw.de/arcgis/rest/services/umwelt_uvo/wasser/MapServer/export?dpi=96&transparent=true&format=png8&LANGUAGE=ger&layers=show%3A0&bbox=423741.35640169494%2C5774665.972381661%2C580284.3903297358%2C5820528.189352766&bboxSR=25832&imageSR=25832&size=2048%2C600&f=image">example</a>)
-            is given, the WMS Format plugin tries to build the neccessery modification for requesting leaflet supporting tiles.</p>
+            is given, the map requests tiles from the corresponding service.</p>
 
         <h3>Limitations</h3>
-        <p>WMS support is currently limited to tiles and Legends. Data fetch are currently not supported.</p>
+        <p>WMS supports map tiles and available legends. It does not retrieve individual feature data.</p>
 
         <footer>
             <a href="../about/privacy.html">Privacy policy / Datenschutzerklärung</a>

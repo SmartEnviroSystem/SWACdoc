@@ -12,16 +12,19 @@
         <script src="/SWAC/swac/libs/uikit/js/uikit.min.js"></script>
         <script src="/SWAC/swac/libs/uikit/js/uikit-icons.min.js"></script>
         <script src="/SWAC/swac/swac.js" type="module"></script>
+        <script src="../../../js/visualisation/datadescription/example6.js"></script>
     </head>
     <body>
         <!--<header id="head_navigation" swa="Navigation FROM routes.json"></header>-->
         <article>
             <h1>Example 6: Get description for a subattribute</h1>
-            <p>When data is more complex and the datasets attribute is an array or object, you can 
-                also create a description for an attribute of this sub object.</p>
+            <p>Each object in the table has two nested values. For the first row, the description
+                maps objval.pos (10) to “Positive” and objval.neg (-10) to “Negative”.
+                The raw object stays in the table for comparison.</p>
+            <p id="nested_values"></p>
 
             <div id="datadescription_example6_present" swa="Present FROM ../../../data/visualisation/datadescription/example3/exampledata.json TEMPLATE table_for_all_datasets"></div>
-            <div id="datadescription_example6" swa="Datadescription FROM ../../../data/visualisation/datadescription/example4/description_definition.json"></div>
+            <div id="datadescription_example6" swa="Datadescription FROM ../../../data/visualisation/datadescription/example6/description_definition.json"></div>
 
             <fieldset>
                 <legend>VIEW-Requestor</legend>
@@ -30,14 +33,12 @@
             </fieldset>
             <fieldset>
                 <legend>CONFIGURATION</legend>
-                <p>There is no configuration needed for this example.</p>
-                </fieldset>
+                <div id="nested_config" swa="Coder FROM ../../../js/visualisation/datadescription/example6.js"></div>
+            </fieldset>
             <fieldset>
                 <legend>DATASOURCE</legend>
-                <p>This example uses the same description definition as example 4.</p>
-                <!--<div id="datadescription_example6_datasource" swa="Coder FROM ../../../data/visualisation/datadescription/example4/description_definition.json"></div>-->
-                <p>This is the same data displayed in example 3.</p>
-                <!--<div id="datadescription_example6_present_datasource" swa="Coder FROM ../../../data/visualisation/datadescription/example3/exampledata.json"></div>-->
+                <div id="datadescription_example6_datasource" swa="Coder FROM ../../../data/visualisation/datadescription/example6/description_definition.json"></div>
+                <div id="datadescription_example6_present_datasource" swa="Coder FROM ../../../data/visualisation/datadescription/example3/exampledata.json"></div>
             </fieldset>
         </article>
         <footer>

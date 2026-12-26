@@ -1,4 +1,7 @@
 window['worldmap2d_example24_options'] = {
+    startPointLat: 52.17,
+    startPointLon: 8.86,
+    zoom: 10,
     // Add models
     modelFiles: [
         {

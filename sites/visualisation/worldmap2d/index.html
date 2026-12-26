@@ -72,12 +72,13 @@
                 <br>There is no configuration needed to provide this functionality.</p>
             <a href="example1.html" target="_blank">Open example</a>
             <br><b>Some more examples:</b>
-            <br><a href="example1.html?modelurl=https://www.opengeodata.nrw.de/produkte/geologie/boden/BK/MOORKULISSENRW/LandesmoorkulisseNRW_EPSG25832_Shape.zip&type=SHAPE" target="_blank">Landesmoorkulisse NRW</a>
-            <br><a href="example1.html?modelurl=https://www.opengeodata.nrw.de/produkte/umwelt_klima/wasser/oberflaechengewaesser/ogwk3d/OW-Wasserkoerper-3D-NRW_EPSG25832_Shape.zip&type=SHAPE" target="_blank">Oberflächenwasserkörper NRW</a>
+            <br><a href="example1.html?modelurl=../../../data/visualisation/worldmap2d_3d/example10/moore.zip&amp;type=SHAPE&amp;name=Landesmoorkulisse%20NRW" target="_blank">Landesmoorkulisse NRW</a>
+            <br><a href="example1.html?modelurl=../../../data/visualisation/worldmap2d_3d/example10/wasser.zip&amp;type=SHAPE&amp;name=Oberflächenwasserkörper%20NRW" target="_blank">Oberflächenwasserkörper NRW (Seen)</a>
+            <p>Local shapefiles from OpenGeodata.NRW: <a href="https://www.opengeodata.nrw.de/produkte/geologie/boden/BK/MOORKULISSENRW/">Landesmoorkulisse</a> and the lake layer from <a href="https://www.opengeodata.nrw.de/produkte/umwelt_klima/wasser/wrrl/owk3d/">OWK 3D</a> (2022–2027).</p>
 
             <h3>Example 11: Add model files per input</h3>
             <p>While data can be added by datasets over the well known component interfaces (addSet())
-                model files are special to the map and can be added by addModelFile(), over input dialog or
+                model files are special to the map and can be added by loadModelFile(), over input dialog or
                 per url parameter modelurl.</p>
             <a href="example11.html" target="_blank">Open example</a>
 
@@ -141,14 +142,14 @@
             <a href="example23.html" target="_blank">Open example</a>
 
             <h3>Example 24: Interpolate values between points</h3>
-            <p>Values between points can be interpolated useing the Interpolator plugin. (Currently supports only data from geoJSON models)</p>
+            <p>Values between points can be interpolated using the Interpolator plugin. (Currently supports only data from geoJSON models)</p>
             <a href="example24.html" target="_blank">Open example</a>
 
             <h3>Example 25: Fetch data from API for clicked location</h3>
             <p>With use of the DataAPIShowModal plugin data from APIs can be shown in a modal dialog after click on the map.</p>
             <a href="example25.html" target="_blank">Open example</a>
 
-            <h3>Example 26: Use datapoints with coordinates given in subobjects</h3>
+            <h3>Example 26: Nested coordinates and a local weather snapshot</h3>
             <p>Sometimes data is delivered in more complex strucutre. You can use the datasources attribute in configuration to add datasources with more options.</p>
             <a href="example26.html" target="_blank">Open example</a>
 
@@ -175,7 +176,7 @@
             <a href="example31.html" target="_blank">Open example</a>
 
             <h3>Example 32: Advanced options for geoJSON models</h3>
-            <p>If you add geoJSON models to your map, you can improve user exprince with data display, iconised view, data based rotation and animation.</p>
+            <p>Explore a local weather snapshot with GeoJSON markers, pop-ups and wind-dependent animation.</p>
             <a href="example32.html" target="_blank">Open example</a>
 
             <h3>Example 33: Create new datapoints on map</h3>
