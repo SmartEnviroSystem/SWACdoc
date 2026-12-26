@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <title>SWAC - datadescription component - Example 4: Useing class descriptions</title>
+        <title>SWAC - datadescription component - Example 4: Colour table cells by range</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width,initial-scale=1.0">
         <link rel="icon" type="image/png" sizes="32x32" href="../../../files/icons/32x32.png">
@@ -12,16 +12,13 @@
         <script src="/SWAC/swac/libs/uikit/js/uikit.min.js"></script>
         <script src="/SWAC/swac/libs/uikit/js/uikit-icons.min.js"></script>
         <script src="/SWAC/swac/swac.js" type="module"></script>
+        <script src="../../../js/visualisation/datadescription/example4.js"></script>
     </head>
     <body>
-        <!--<header id="head_navigation" swa="Navigation FROM routes.json"></header>-->
+        <header id="head_navigation" swa="Navigation FROM routes.json"></header>
         <article>
-            <h3>Example 4: Useing class descriptions</h3>
-            <p>
-                Data can be visualised in classes useing the < calcmode. Then the data will
-                be grouped into classes on wich the visualisation applies.
-                <br>Support this project to get implementation of more calcmodes.
-            </p>
+            <h1>Example 4: Colour table cells by range</h1>
+            <p>The <code>&lt;</code> rule uses the first upper limit greater than the value. For example, 92.0123 is below 100 and appears in blue.</p>
 
             <div id="datadescription_example4_present" swa="Present FROM ../../../data/visualisation/datadescription/example3/exampledata.json TEMPLATE table_for_all_datasets"></div>
             <div id="datadescription_example4" swa="Datadescription FROM ../../../data/visualisation/datadescription/example4/description_definition.json"></div>
@@ -33,14 +30,14 @@
             </fieldset>
             <fieldset>
                 <legend>CONFIGURATION</legend>
-                <p>This example does not need configuration.</p>
+                <div id="datadescription_example4_config" swa="Coder FROM ../../../js/visualisation/datadescription/example4.js"></div>
             </fieldset>
             <fieldset>
                 <legend>DATASOURCE</legend>
-                <p>This example changes the calcmode.</p>
-                <!--<div id="datadescription_example4_datasource" swa="Coder FROM ../../../data/visualisation/datadescription/example4/description_definition.json"></div>-->
+                <p>The legend defines separate limits for doubleval and intval.</p>
+                <div id="datadescription_example4_datasource" swa="Coder FROM ../../../data/visualisation/datadescription/example4/description_definition.json"></div>
                 <p>This is the same data displayed in example 3.</p>
-                <!--<div id="datadescription_example4_present_datasource" swa="Coder FROM ../../../data/visualisation/datadescription/example3/exampledata.json"></div>-->
+                <div id="datadescription_example4_present_datasource" swa="Coder FROM ../../../data/visualisation/datadescription/example3/exampledata.json"></div>
             </fieldset>
         </article>
         <footer>

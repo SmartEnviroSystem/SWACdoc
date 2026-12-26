@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <title>SWAC - datadescription component - Example 3: Formatting data with use of the present component</title>
+        <title>SWAC - datadescription component - Example 3: Colour table cells by exact value</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width,initial-scale=1.0">
         <link rel="icon" type="image/png" sizes="32x32" href="../../../files/icons/32x32.png">
@@ -16,17 +16,13 @@
         <script src="../../../js/visualisation/datadescription/example3.js"></script>
     </head>
     <body>
-        <!--<header id="head_navigation" swa="Navigation FROM routes.json"></header>-->
+        <header id="head_navigation" swa="Navigation FROM routes.json"></header>
         <article>
-            <h1>Example 3: Formatting data with use of the present component</h1>
-            <p>Datadescription component can be used to color displayed data.
-                <br>Data is formated on base of bindpoints, so data can be formated in any component that uses bindpoints in their template.
-                <br>Some components integrate support for datadescription, even if they use other display technique. e.g. Worldmap3D.
-            </p>
-
+            <h1>Example 3: Colour table cells by exact value</h1>
+            <p>Present displays the data. Datadescription matches each <code>doubleval</code> and <code>stringval</code> to its exact value in the legend.</p>
 
             <div id="datadescription_example3_present" swa="Present FROM ../../../data/visualisation/datadescription/example3/exampledata.json TEMPLATE table_for_all_datasets"></div>
-            <div id="datadescription_example3" swa="Datadescription FROM ../../../data/visualisation/datadescription/example2/description_definition.json"></div>
+            <div id="datadescription_example3" swa="Datadescription FROM ../../../data/visualisation/datadescription/example1/description_definition.json"></div>
 
             <fieldset>
                 <legend>VIEW-Requestor</legend>
@@ -35,26 +31,15 @@
             </fieldset>
             <fieldset>
                 <legend>CONFIGURATION</legend>
-                <p>This example does not need configuration.</p>
+                <div id="datadescription_example3_config" swa="Coder FROM ../../../js/visualisation/datadescription/example3.js"></div>
             </fieldset>
             <fieldset>
                 <legend>DATASOURCE</legend>
-                <p>This example uses the same description resource as example 2.</p>
-                <div id="datadescription_example3_datasource" swa="Coder FROM ../../../data/visualisation/datadescription/example2/description_definition.json"></div>
-                <p>The data is used from other example resource:</p>
+                <p>This example uses the same description resource as example 1.</p>
+                <div id="datadescription_example3_datasource" swa="Coder FROM ../../../data/visualisation/datadescription/example1/description_definition.json"></div>
+                <p>Table data:</p>
                 <div id="datadescription_example3_present_datasource" swa="Coder FROM ../../../data/visualisation/datadescription/example3/exampledata.json"></div>
             </fieldset>
-
-
-
-            Binding javascript:
-            <pre><code class="lang-javascript">
-window.swac.reactions.addReaction(function(requestors) {
-    requestors['datadescription_example1'].swac_comp.formatDataElement(requestors['datadescription_example2']);
-},'datadescription_example1','datadescription_example2');
-        </code></pre>
-
-
         </article>
         <footer>
             <a href="../../about/privacy.html">Privacy policy / Datenschutzerklärung</a>

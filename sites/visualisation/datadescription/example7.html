@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <title>SWAC - datadescription component - Example 7: Useing gradient colors</title>
+        <title>SWAC - datadescription component - Example 7: Colour table cells with a gradient</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width,initial-scale=1.0">
         <link rel="icon" type="image/png" sizes="32x32" href="../../../files/icons/32x32.png">
@@ -12,13 +12,13 @@
         <script src="/SWAC/swac/libs/uikit/js/uikit.min.js"></script>
         <script src="/SWAC/swac/libs/uikit/js/uikit-icons.min.js"></script>
         <script src="/SWAC/swac/swac.js" type="module"></script>
+        <script src="../../../js/visualisation/datadescription/example7.js"></script>
     </head>
     <body>
         <header id="head_navigation" swa="Navigation FROM routes.json"></header>
         <article>
-            <h1>Example 7: Useing gradient colors</h1>
-            <p>Use the gradient calcmode to get colors calculated from the value that
-                lies between fixed colors for values.</p>
+            <h1>Example 7: Colour table cells with a gradient</h1>
+            <p>The <code>gradient</code> rule blends the colours of the two surrounding legend values. For example, 519.0234 lies between 100 (blue) and 1000 (yellow).</p>
 
             <div id="datadescription_example7_present" swa="Present FROM ../../../data/visualisation/datadescription/example3/exampledata.json TEMPLATE table_for_all_datasets"></div>
             <div id="datadescription_example7" swa="Datadescription FROM ../../../data/visualisation/datadescription/example7/description_definition.json"></div>
@@ -30,12 +30,12 @@
             </fieldset>
             <fieldset>
                 <legend>CONFIGURATION</legend>
-                <p>This example does not need configuration.</p>
+                <div id="datadescription_example7_config" swa="Coder FROM ../../../js/visualisation/datadescription/example7.js"></div>
             </fieldset>
             <fieldset>
                 <legend>DATASOURCE</legend>
                 <p>Calcmode set to 'gradient'</p>
-                <div id="datadescription_example7_datasource" swa="Coder FROM ../../../data/visualisation/datadescription/example4/description_definition.json"></div>
+                <div id="datadescription_example7_datasource" swa="Coder FROM ../../../data/visualisation/datadescription/example7/description_definition.json"></div>
                 <p>This is the same data displayed in example 3.</p>
                 <div id="datadescription_example7_present_datasource" swa="Coder FROM ../../../data/visualisation/datadescription/example3/exampledata.json"></div>
             </fieldset>

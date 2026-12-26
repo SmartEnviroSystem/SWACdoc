@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>SWAC - Worldmap2d component - Example 31: Load models for the current viewport</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <link rel="icon" type="image/png" sizes="32x32" href="../../../files/icons/32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="../../../files/icons/16x16.png">
+        <link rel="stylesheet" type="text/css" href="../../../css/global.css">
+
+        <link rel="stylesheet" type="text/css" href="/SWAC/swac/libs/uikit/css/uikit.min.css">
+        <script src="/SWAC/swac/libs/uikit/js/uikit.min.js"></script>
+        <script src="/SWAC/swac/swac.js" type="module"></script>
+
+        <script src="../../../js/visualisation/worldmap2d/example31.js"></script>
+    </head>
+    <body>
+        <header id="head_navigation" swa="Navigation FROM routes.json"></header>
+
+        <h1>Example 31: Load models for the current viewport</h1>
+        <p>Choose North or South, then show both areas. Pan or zoom the map to change the selection.
+            Worldmap2d loads a local GeoJSON file when its bounding box intersects the visible map.
+            Leaving that area removes the model from the map.</p>
+        <p>
+            <button type="button" disabled id="viewport_north">North</button>
+            <button type="button" disabled id="viewport_south">South</button>
+            <button type="button" disabled id="viewport_all">Show both</button>
+            Matching areas: <output id="viewport_areas"></output>
+        </p>
+        <div id="worldmap2d_example31" swa="Worldmap2d"></div>
+
+        <fieldset>
+            <legend>VIEW-Requestor</legend>
+            <div id="worldmap2d_example31_html" swa="Coder FROM #worldmap2d_example31"></div>
+        </fieldset>
+        <fieldset>
+            <legend>CONFIGURATION</legend>
+            <div id="worldmap2d_example31_conf" swa="Coder FROM ../../../js/visualisation/worldmap2d/example31.js"></div>
+        </fieldset>
+        <fieldset>
+            <legend>DATASOURCE</legend>
+            <p>Local GeoJSON files from Example 24:
+                <a href="../../../data/visualisation/worldmap2d_3d/example24/polygon1.geojson">North</a> and
+                <a href="../../../data/visualisation/worldmap2d_3d/example24/polygon5.geojson">South</a>.</p>
+            <p>For a service that filters by bounding box, use a model URL with
+                <code>bbox={lon-left},{lat-bottom},{lon-right},{lat-top}</code>.
+                Worldmap2d replaces these placeholders after a pan or zoom. This local example
+                selects files by their bounds instead.</p>
+        </fieldset>
+
+        <footer>
+            <a href="../../about/privacy.html">Privacy policy / Datenschutzerklärung</a>
+            <a href="../../about/imprint.html">Imprint / Impressum</a>
+            <a class="toplink" href="#">Top</a>
+        </footer>
+    </body>
+</html>

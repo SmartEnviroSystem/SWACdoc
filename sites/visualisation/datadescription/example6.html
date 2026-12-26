@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <title>SWAC - datadescription component - Example 6: Get description for a subattribute</title>
+        <title>SWAC - datadescription component - Example 6: Format nested values in objval</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width,initial-scale=1.0">
         <link rel="icon" type="image/png" sizes="32x32" href="../../../files/icons/32x32.png">
@@ -15,12 +15,12 @@
         <script src="../../../js/visualisation/datadescription/example6.js"></script>
     </head>
     <body>
-        <!--<header id="head_navigation" swa="Navigation FROM routes.json"></header>-->
+        <header id="head_navigation" swa="Navigation FROM routes.json"></header>
         <article>
-            <h1>Example 6: Get description for a subattribute</h1>
-            <p>Each object in the table has two nested values. For the first row, the description
-                maps objval.pos (10) to “Positive” and objval.neg (-10) to “Negative”.
-                The raw object stays in the table for comparison.</p>
+            <h1>Example 6: Format nested values in objval</h1>
+            <p>Compare the raw <code>objval</code> object in the first table row with the labels and colours for its two fields.
+                Read the formatted output below. <code>objval.pos</code> (10) appears as a green <strong>Positive</strong> label and <code>objval.neg</code> (-10) as a red <strong>Negative</strong> label. The table keeps the original values.</p>
+
             <p id="nested_values"></p>
 
             <div id="datadescription_example6_present" swa="Present FROM ../../../data/visualisation/datadescription/example3/exampledata.json TEMPLATE table_for_all_datasets"></div>
