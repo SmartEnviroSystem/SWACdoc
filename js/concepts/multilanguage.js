@@ -4,7 +4,7 @@ window.multilanguage_translator_options = {
 
 window.multilanguage_empty_options = {
     showWhenNoData: true,
-    showWhenNoDataMsg: 'multilanguage_empty_nodata'
+    showWhenNoDataMsg: 'multilanguage.empty_nodata'
 };
 
 const examples = document.getElementById('multilanguage_examples');
@@ -27,7 +27,7 @@ const examplesReady = fetch('../../files/coder/concepts/multilanguage/placeholde
 
 function showMessage() {
     const language = window.swac?.lang;
-    const phrase = language?.getTranslationForId('multilanguage_errors');
+    const phrase = language?.getTranslationForId('multilanguage.errors');
     if (phrase && count.reportValidity()) {
         message.textContent = language.replacePlaceholders(phrase, 'number', count.value);
     }
@@ -42,7 +42,7 @@ document.addEventListener('swac_lang_loaded', async event => {
 
     try {
         await language.loadTranslationFile(
-            config.app_root + '/data/languages/MediaDemo', 'MediaDemo', lang
+            config.app_root + '/langs/concepts/MediaDemo', 'MediaDemo', lang
         );
     } catch (error) {
         document.getElementById('multilanguage_custom_label').textContent = String(error);

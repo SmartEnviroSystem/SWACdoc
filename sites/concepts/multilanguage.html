@@ -32,7 +32,8 @@
                 <thead><tr><th>Type</th><th>Location or loading method</th><th>Purpose</th><th>Example</th></tr></thead>
                 <tbody>
                     <tr><td><a href="#component-language-file">Component-Language-File</a></td><td><code>components/&lt;Component&gt;/langs/&lt;language&gt;.js</code></td><td>Default component labels</td><td><code>Present.value</code></td></tr>
-                    <tr><td><a href="#app-language-file">App-Language-File</a></td><td><code>/data/languages/app_&lt;language&gt;.js</code> in this documentation app, listed in the Translator data source</td><td>App-wide keys and component overrides</td><td><code>multilanguage_text</code> and <code>Present.property</code></td></tr>
+                    <tr><td><a href="#page-language-file">Page language file</a></td><td><code>langs/concepts/multilanguage_en.js</code></td><td>Text for this page</td><td><code>multilanguage.text</code></td></tr>
+                    <tr><td><a href="#app-language-file">App-Language-File</a></td><td><code>/langs/concepts/app_&lt;language&gt;.js</code> in this documentation app, listed in the Translator data source</td><td>App-wide keys and component overrides</td><td><code>Present.property</code></td></tr>
                     <tr><td><a href="#custom-language-file">Custom-Language-File</a></td><td>Load a file with <code>window.swac.lang.loadTranslationFile()</code></td><td>Additional namespaced entries</td><td><code>MediaDemo.noTitle</code></td></tr>
                 </tbody>
             </table>
@@ -47,18 +48,29 @@
 
             <section id="app-language-file">
                 <h2>App-Language-File</h2>
-                <p>Place application translations in ES modules named <code>app_en.js</code>, <code>app_de.js</code>, and so on. This project keeps them under <code>data/languages</code>. The language list explicitly loads them; the directory alone does not activate a translation. Each module exports a default object. Use one app module per language. Loading another module with the same namespace replaces that namespace rather than merging its keys.</p>
+                <p>Place application translations in ES modules named <code>app_en.js</code>, <code>app_de.js</code>, and so on. This example keeps its override modules under <code>langs/concepts</code>. The language list explicitly loads them; the directory alone does not activate a translation. Each module exports a default object. Use one app module per language. Keep page-specific text in the page language file below.</p>
                 <div id="multilanguage_language_list" swa="Coder FROM ../../data/languages/translation_files.json"></div>
-                <div id="multilanguage_app_en" swa="Coder FROM ../../data/languages/app_en.js"></div>
-                <div id="multilanguage_app_de" swa="Coder FROM ../../data/languages/app_de.js"></div>
+                <div id="multilanguage_app_en" swa="Coder FROM ../../langs/concepts/app_en.js"></div>
+                <div id="multilanguage_app_de" swa="Coder FROM ../../langs/concepts/app_de.js"></div>
                 <p>App keys are looked up first. A literal key such as <code>"Present.property"</code> overrides the normal component label. Live override: <strong id="multilanguage_override" swac_lang="Present.property">Property</strong>.</p>
+
+            </section>
+
+            <section id="page-language-file">
+                <h2>Page language file</h2>
+                <p>On a language switch, SWAC maps <code>sites/concepts/multilanguage.html</code> to
+                    <code>langs/concepts/multilanguage_&lt;language&gt;.js</code>. The file name supplies the namespace.
+                    Use <code>multilanguage.text</code> for the <code>text</code> entry. The page module loads automatically
+                    and does not need a <code>swac_files</code> entry.</p>
+                <div id="multilanguage_page_en" swa="Coder FROM ../../langs/concepts/multilanguage_en.js"></div>
+                <div id="multilanguage_page_de" swa="Coder FROM ../../langs/concepts/multilanguage_de.js"></div>
 
                 <h3>Translation placeholders in HTML</h3>
                 <div id="multilanguage_examples"></div>
                 <div id="multilanguage_markup_html" swa="Coder FROM ../../files/coder/concepts/multilanguage/placeholders.html.txt"></div>
 
                 <h3>Empty-data messages</h3>
-                <p>To translate an empty-data message, enable <code>showWhenNoData</code> and set <code>showWhenNoDataMsg</code> to a key from the app file. This requestor uses <code>multilanguage_empty_nodata</code>.</p>
+                <p>To translate an empty-data message, enable <code>showWhenNoData</code> and set <code>showWhenNoDataMsg</code> to a translation key. This requestor uses <code>multilanguage.empty_nodata</code>.</p>
                 <div id="multilanguage_empty" swa="Present FROM none"></div>
                 <div id="coder_empty_data_message" swa="Coder FROM #multilanguage_empty"></div>
 
@@ -80,7 +92,7 @@
                 <p>Keep additional wording in a module such as <code>MediaDemo_en.js</code> with a default export. Pass the file prefix without <code>_en.js</code>, the lookup namespace, and the language to <code>loadTranslationFile()</code>. A prefix that ends in a slash loads <code>en.js</code> directly inside that directory.</p>
                 <p>The JavaScript example above loads the MediaDemo module after a language change and calls <code>translateAll(document)</code> when it is ready. The same module is displayed below.</p>
                 <p>Live custom label: <strong id="multilanguage_custom_label" swac_lang="MediaDemo.noTitle">No title</strong></p>
-                <div id="multilanguage_custom_en" swa="Coder FROM /SWAC/swac/components/Mediaplayer/langs/mediacode_en.js"></div>
+                <div id="multilanguage_custom_en" swa="Coder FROM ../../langs/concepts/MediaDemo_en.js"></div>
             </section>
         </article>
         <footer>

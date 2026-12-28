@@ -1,3 +1,4 @@
+/* Label colours and typography for the datalist. */
 .label1 {
     background-color: #ff4d4d;
     color: white;
@@ -27,4 +28,16 @@
     gap: 4px;
     cursor: pointer;
     border: 2px dashed #66cc66;
+}
+
+/* Keep the label controls usable on narrow screens. */
+@media (max-width: 40rem) {
+    #labeling_example3 .label-container {
+        flex-wrap: wrap;
+
+        & .uk-label {
+            white-space: normal;
+            overflow-wrap: anywhere;
+        }
+    }
 }

@@ -2,7 +2,8 @@
     "records": [
         {
             "id": 1,
-            "name": "Label1"
+            "name": "Label1",
+            "class": "label1"
         },
         {
             "id": 2,

@@ -43,6 +43,51 @@ article {
     z-index: 10;
 }
 
+/* Let the sticky header grow when the menu wraps onto a second row. */
+#head_navigation[swa^="Navigation"] {
+    height: auto;
+}
+
+#head_navigation .uk-navbar-container {
+    min-height: 50px;
+}
+
+#head_navigation .uk-navbar-right,
+#head_navigation .uk-navbar-nav {
+    flex-wrap: wrap;
+    gap: 0 8px;
+    min-width: 0;
+    max-width: 100%;
+}
+
+#head_navigation .uk-navbar-nav > li > a {
+    min-height: 52px;
+}
+
+#head_navigation + :is(h1, h2, h3, h4, h5, h6) {
+    margin-top: 1rem;
+}
+
+/* Older examples used line breaks to clear the fixed-height menu. */
+#head_navigation + br,
+#head_navigation + br + br,
+#head_navigation + article > br:first-child,
+#head_navigation + article > br:first-child + br {
+    display: none;
+}
+
+#head_navigation + article > br:first-child + br + h1 {
+    margin-top: 0;
+}
+
+article fieldset {
+    min-inline-size: 0;
+}
+
+article .swac_coder_wrapper pre {
+    overflow-x: auto;
+}
+
 /* footer */
 body > footer {
     position: absolute;

@@ -19,14 +19,10 @@
         <header id="head_navigation" swa="Navigation FROM routes.json"></header>
         <article>
             <h3>Example 1: Show available rooms</h3>
-            <p>
-                Booking component allows to list items, such as rooms, devices or 
-                other stuff available for booking. Useing a second datasource with 
-                made bookings it's possible to show the current booking state.
-                <br>The bookingdata entered by the user can be send to a seperate 
-                script, allowing it to use enhanced backend scripts, like sending a
-                verification email.
-            </p>
+            <p>Compare the room list with the stored bookings. This static example shows a snapshot,
+                including the booked room and its recorded end date.</p>
+            <p>Select an available item to preview its booking form. Submission is disabled because
+                this example uses local JSON files. No personal data is saved.</p>
             <div id="booking_example1" swa="Booking FROM ../../../data/input/booking/example1/rooms.json"></div>
 
             <fieldset>
@@ -40,6 +36,8 @@
             <fieldset>
                 <legend>DATASOURCE</legend>
                 <div id="booking_example1_datasource" swa="Coder FROM ../../../data/input/booking/example1/rooms.json"></div>
+                <p>Existing bookings</p>
+                <div id="booking_example1_bookings" swa="Coder FROM ../../../data/input/booking/example1/rooms_bookings.json"></div>
             </fieldset>
 
         </article>

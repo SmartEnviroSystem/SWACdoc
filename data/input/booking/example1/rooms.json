@@ -3,14 +3,14 @@
         "id": 1,
         "title": "Zimmer 1",
         "desc": "Ausstattung:<ul><li>2 Betten</li><li>1 Dusche</li><li>Freies WLAN</li></ul>",
-        "img": "../data/media/cat_snapwire.jpg",
+        "img": "../../../data/media/player/example1/cat_snapwire.jpg",
         "price": 9.99
     },
     {
         "id": 2,
         "title": "Zimmer 2",
-        "desc": "Ausstattung:<ul><li>2 Betten</li><li>1 Dusche</li></i>Freies WLAN</li></ul>",
-        "img": "../data/media/cover.jpg",
+        "desc": "Ausstattung:<ul><li>2 Betten</li><li>1 Dusche</li><li>Freies WLAN</li></ul>",
+        "img": "../../../data/media/player/example1/cover.jpg",
         "price": 9.99
     },
     {

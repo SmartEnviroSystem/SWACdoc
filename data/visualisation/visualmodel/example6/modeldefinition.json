@@ -3,8 +3,8 @@
         {
             "id": 2,
             "name": "Roof",
-            "image": "../../../data/visualisation/visualmodel/example5/roof.jpg",
-            "image2": "../../../data/visualisation/visualmodel/example5/roof.tif",
+            "image": "../../../data/visualisation/visualmodel/example6/roof.jpg",
+            "image2": "../../../data/visualisation/visualmodel/example6/roof.tif",
             "x": 10,
             "y": 10,
             "width": 1413,
@@ -18,7 +18,7 @@
             "y": 370,
             "width": 45,
             "height": 20,
-            "fillColor": "grey"
+            "fillcolor": "grey"
         },
         {
             "id": 4,
@@ -28,7 +28,7 @@
             "y": 420,
             "width": 45,
             "height": 20,
-            "fillColor": "#0000ff"
+            "fillcolor": "#0000ff"
         },
         {
             "id": 5,
@@ -38,7 +38,7 @@
             "y": 470,
             "width": 45,
             "height": 20,
-            "fillColor": "red"
+            "fillcolor": "red"
         },
         {
             "id": 6,
@@ -455,7 +455,7 @@
             "y": 906,
             "width": 65,
             "height": 40,
-            "bordercolor": "#7CFC00"
+            "borderColor": "#7CFC00"
         },
         {
             "id": 52,
@@ -673,7 +673,7 @@
             "y": 600,
             "width": 65,
             "height": 40,
-            "bordercolor": "#DC143C"
+            "borderColor": "#DC143C"
         },
         {
             "id": 22,

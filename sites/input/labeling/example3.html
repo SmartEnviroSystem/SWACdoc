@@ -19,9 +19,8 @@
         <article>       
 
             <h3>Example 3: Datalist labeling with classes</h3>
-            <p>Add a datalist labeling feature to your datasets.<br>This example shows how to use classes to change the design of the labels.
-                <br>Note that removing label  will not 
-                work in this example, because the example file cant remove form database or json file.</p>
+            <p>Compare the label styles with the CSS below. The page loads <code>label.css</code>
+                as a stylesheet and Coder displays the same file. This local example cannot save changes to the JSON file.</p>
 
             <fieldset>
                 <legend>VIEW-Requestor</legend>
@@ -40,20 +39,22 @@
 
             <fieldset>
                 <legend>DATASOURCE</legend>
-                <p>This uses the same datasource as example 3.</p>
+                <p>The label definitions specify the names and styles.</p>
                 <div id="labeling_example3_datasource" swa="Coder FROM ../../../data/input/labeling/example3/label_example3.json"></div>
             </fieldset>
 
             <fieldset>
-                <legend>CSS-CLASS</legend>
-                <p>label.css</p>
+                <legend>CSS source</legend>
+                <p>Use <code>Coder FROM</code> with the path to a <code>.css</code> file.
+                    Coder highlights the original source and preserves indentation and comments when copying.
+                    Call <code>requestor.swac_comp.reload()</code> on the Coder element to fetch it again.</p>
                 <div id="labeling_example3_class_datasource" swa="Coder FROM ../../../data/input/labeling/example3/label.css"></div>
             </fieldset>
 
         </article>
         <footer>
-            <a href="../about/privacy.html">Privacy policy / Datenschutzerklärung</a>
-            <a href="../about/imprint.html">Imprint / Impressum</a>
+            <a href="../../about/privacy.html">Privacy policy / Datenschutzerklärung</a>
+            <a href="../../about/imprint.html">Imprint / Impressum</a>
             <a class="toplink" href="#">Top</a>
         </footer>
     </body>

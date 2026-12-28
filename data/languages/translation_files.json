@@ -2,13 +2,13 @@
     {
         "swac_lng": "en",
         "swac_files": [
-            "data/languages/app_en.js"
+            "langs/concepts/app_en.js"
         ]
     },
     {
         "swac_lng": "de",
         "swac_files": [
-            "data/languages/app_de.js"
+            "langs/concepts/app_de.js"
         ]
     }
 ]
